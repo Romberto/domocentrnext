@@ -2,7 +2,15 @@ import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
   output: "export",
-  images: { unoptimized: true },
+  images: {
+    unoptimized: true, // для статического экспорта (нет серверного оптимизатора)
+    remotePatterns: [
+      // Домены, откуда API будет отдавать изображения проектов.
+      // Учитываются только когда unoptimized: false (после перехода на сервер).
+      { protocol: "https", hostname: "domocentrsar.ru" },
+      { protocol: "https", hostname: "api.domocentrsar.ru" },
+    ],
+  },
   trailingSlash: true,
   experimental: {
     agentFeedback: true,

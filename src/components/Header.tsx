@@ -30,14 +30,12 @@ export default function Header() {
           <ul className="flex items-center gap-8">
             {NAV.map((item) => (
               <li key={item.href}>
-                <a
+                <Link
                   href={item.href}
-                  target="_blank"
-                  rel="noopener noreferrer"
                   className="text-base font-medium text-ink transition-colors hover:text-wood"
                 >
                   {item.label}
-                </a>
+                </Link>
               </li>
             ))}
           </ul>

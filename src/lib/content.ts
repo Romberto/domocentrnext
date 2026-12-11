@@ -24,9 +24,7 @@ export const MESSENGER_LINKS = [
   },
 ] as const;
 
-export const NAV = [
-  { label: "Наши проекты", href: "https://domocentr.pro/projects.html" },
-] as const;
+export const NAV = [{ label: "Наши проекты", href: "/projects" }] as const;
 
 export type Stat = {
   value: string;

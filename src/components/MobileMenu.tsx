@@ -2,6 +2,7 @@
 
 import { useEffect, useRef, useState } from "react";
 import Image from "next/image";
+import Link from "next/link";
 import { CONTACTS, ICONS_DIR, MESSENGER_LINKS, NAV } from "@/lib/content";
 
 export default function MobileMenu() {
@@ -101,15 +102,13 @@ export default function MobileMenu() {
           <ul className="space-y-1">
             {NAV.map((item) => (
               <li key={item.href}>
-                <a
+                <Link
                   href={item.href}
-                  target="_blank"
-                  rel="noopener noreferrer"
                   onClick={close}
                   className="block rounded-[10px] px-3 py-3 text-lg font-bold text-ink transition-colors hover:bg-cream"
                 >
                   {item.label}
-                </a>
+                </Link>
               </li>
             ))}
           </ul>
