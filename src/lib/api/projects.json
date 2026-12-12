@@ -1,0 +1,3093 @@
+[
+  {
+    "id": 1,
+    "slug": "og-227",
+    "title": "OG-227",
+    "technology": "gazobeton",
+    "area": null,
+    "floors": 1,
+    "price": 6500000,
+    "shortDescription": "Указана ориентировочная стоимость строительства.",
+    "description": "Указана ориентировочная стоимость строительства.\n\nТочный расчет выполняется индивидуально с учетом выбранной комплектации и особенностей участка.",
+    "coverImage": "https://domocentr.pro/assets/cache/images/assets/galleries/507/img12-500x375-7e2.jpg",
+    "gallery": [
+      "https://domocentr.pro/assets/cache/images/assets/galleries/507/img7-x-d34.webp",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/507/img7-500x375-7e2.jpg",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/507/img7-500x375-6d1.webp",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/507/img8-x-d34.webp"
+    ],
+    "floorPlans": [
+      "https://domocentr.pro/assets/cache/images/assets/galleries/507/img12-500x375-7e2.jpg",
+      "https://domocentr.pro/assets/cache/images/haj-tek-v3-eskiz-nizkie-okna_page-0003-x-d34.webp",
+      "https://domocentr.pro/assets/cache/images/haj-tek-v3-eskiz-nizkie-okna_page-0003-500x375-5ca.webp"
+    ],
+    "isPublished": false,
+    "createdAt": "2026-12-12T09:49:14+00:00"
+  },
+  {
+    "id": 2,
+    "slug": "os-118",
+    "title": "OS-118",
+    "technology": null,
+    "area": null,
+    "floors": 1,
+    "price": 5500000,
+    "shortDescription": "Указана ориентировочная стоимость строительства.",
+    "description": "Указана ориентировочная стоимость строительства.\n\nТочный расчет выполняется индивидуально с учетом выбранной комплектации и особенностей участка.",
+    "coverImage": "https://domocentr.pro/assets/cache/images/assets/galleries/568/generated-image-august-15-2026-5_46am-500x375-7e2.jpg",
+    "gallery": [
+      "https://domocentr.pro/assets/cache/images/assets/galleries/568/generated-image-august-15-2026-5_44am-x-d34.webp",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/568/generated-image-august-15-2026-5_44am-500x375-7e2.jpg",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/568/generated-image-august-15-2026-5_44am-500x375-6d1.webp",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/568/generated-image-august-15-2026-5_46am-x-d34.webp"
+    ],
+    "floorPlans": [
+      "https://domocentr.pro/assets/cache/images/assets/galleries/568/generated-image-august-15-2026-5_51am-500x375-7e2.jpg",
+      "https://domocentr.pro/assets/cache/images/video/proektdomadlyasajta001-eskiz-v2_page-0003-x-d34.webp",
+      "https://domocentr.pro/assets/cache/images/video/proektdomadlyasajta001-eskiz-v2_page-0003-500x375-5ca.webp"
+    ],
+    "isPublished": false,
+    "createdAt": "2026-12-12T09:49:16+00:00"
+  },
+  {
+    "id": 3,
+    "slug": "o-104",
+    "title": "OS-104",
+    "technology": "sip",
+    "area": null,
+    "floors": 1,
+    "price": 4400000,
+    "shortDescription": "Указана ориентировочная стоимость строительства.",
+    "description": "Указана ориентировочная стоимость строительства.\n\nТочный расчет выполняется индивидуально с учетом выбранной комплектации и особенностей участка.",
+    "coverImage": "https://domocentr.pro/assets/cache/images/assets/galleries/488/white_house_in_forest_7099e704dd-500x375-bfc.jpeg",
+    "gallery": [
+      "https://domocentr.pro/assets/cache/images/assets/galleries/488/white_house_in_forest_64f613db1d-x-d34.webp",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/488/white_house_in_forest_64f613db1d-500x375-bfc.jpeg",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/488/white_house_in_forest_64f613db1d-500x375-6d1.webp",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/488/white_house_in_forest_7099e704dd-x-d34.webp"
+    ],
+    "floorPlans": [
+      "https://domocentr.pro/assets/cache/images/assets/galleries/488/white_house_in_forest_e3f3c17666-500x375-bfc.jpeg",
+      "https://domocentr.pro/assets/cache/images/proekty/vorobyovka109-eskiz_page-0002-x-d34.webp",
+      "https://domocentr.pro/assets/cache/images/proekty/vorobyovka109-eskiz_page-0002-500x375-5ca.webp"
+    ],
+    "isPublished": false,
+    "createdAt": "2026-12-12T09:49:19+00:00"
+  },
+  {
+    "id": 4,
+    "slug": "os-60",
+    "title": "OS-60",
+    "technology": "sip",
+    "area": null,
+    "floors": 1,
+    "price": 3300000,
+    "shortDescription": "Указана ориентировочная стоимость строительства.",
+    "description": "Указана ориентировочная стоимость строительства.\n\nТочный расчет выполняется индивидуально с учетом выбранной комплектации и особенностей участка.",
+    "coverImage": "https://domocentr.pro/assets/cache/images/assets/galleries/498/img8-500x375-7e2.jpg",
+    "gallery": [
+      "https://domocentr.pro/assets/cache/images/assets/galleries/498/img12-x-d34.webp",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/498/img12-500x375-7e2.jpg",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/498/img12-500x375-6d1.webp",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/498/img7-x-d34.webp"
+    ],
+    "floorPlans": [
+      "https://domocentr.pro/assets/cache/images/assets/galleries/498/img8-500x375-7e2.jpg",
+      "https://domocentr.pro/assets/cache/images/proekty/planirovki15.11/semyonovsip-eskiz_page-0004-x-d34.webp",
+      "https://domocentr.pro/assets/cache/images/proekty/planirovki15.11/semyonovsip-eskiz_page-0004-500x375-5ca.webp"
+    ],
+    "isPublished": false,
+    "createdAt": "2026-12-12T09:49:21+00:00"
+  },
+  {
+    "id": 5,
+    "slug": "a-55",
+    "title": "A-55",
+    "technology": "sip",
+    "area": null,
+    "floors": null,
+    "price": 2800000,
+    "shortDescription": "Указана ориентировочная стоимость строительства.",
+    "description": "Указана ориентировочная стоимость строительства.\n\nТочный расчет выполняется индивидуально с учетом выбранной комплектации и особенностей участка.",
+    "coverImage": "https://domocentr.pro/assets/cache/images/assets/galleries/566/img8-500x375-7e2.jpg",
+    "gallery": [
+      "https://domocentr.pro/assets/cache/images/assets/galleries/566/img11-x-d34.webp",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/566/img11-500x375-7e2.jpg",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/566/img11-500x375-6d1.webp",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/566/img12-x-d34.webp"
+    ],
+    "floorPlans": [
+      "https://domocentr.pro/assets/cache/images/assets/galleries/566/img8-500x375-7e2.jpg",
+      "https://domocentr.pro/assets/cache/images/planirovka/o1-160/olgaafrejm-eskiz_page-0003-x-d34.webp",
+      "https://domocentr.pro/assets/cache/images/planirovka/o1-160/olgaafrejm-eskiz_page-0003-500x375-5ca.webp",
+      "https://domocentr.pro/assets/cache/images/planirovka/o1-160/olgaafrejm-eskiz_page-0004-x-d34.webp",
+      "https://domocentr.pro/assets/cache/images/planirovka/o1-160/olgaafrejm-eskiz_page-0004-500x375-5ca.webp"
+    ],
+    "isPublished": false,
+    "createdAt": "2026-12-12T09:49:23+00:00"
+  },
+  {
+    "id": 6,
+    "slug": "o-137",
+    "title": "O-137",
+    "technology": "gazobeton",
+    "area": null,
+    "floors": 1,
+    "price": 5200000,
+    "shortDescription": "Указана ориентировочная стоимость строительства.",
+    "description": "Указана ориентировочная стоимость строительства.\n\nТочный расчет выполняется индивидуально с учетом выбранной комплектации и особенностей участка.",
+    "coverImage": "https://domocentr.pro/assets/cache/images/assets/galleries/532/img8-500x375-7e2.jpg",
+    "gallery": [
+      "https://domocentr.pro/assets/cache/images/assets/galleries/532/img7-x-d34.webp",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/532/img7-500x375-7e2.jpg",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/532/img7-500x375-6d1.webp",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/532/img11-x-d34.webp"
+    ],
+    "floorPlans": [
+      "https://domocentr.pro/assets/cache/images/assets/galleries/532/img8-500x375-7e2.jpg",
+      "https://domocentr.pro/assets/cache/images/proekty/romanustkurdyumgbb-eskiz_page-0003-x-d34.webp",
+      "https://domocentr.pro/assets/cache/images/proekty/romanustkurdyumgbb-eskiz_page-0003-500x375-5ca.webp"
+    ],
+    "isPublished": false,
+    "createdAt": "2026-12-12T09:49:25+00:00"
+  },
+  {
+    "id": 7,
+    "slug": "os-99",
+    "title": "OS-99",
+    "technology": "sip",
+    "area": null,
+    "floors": 1,
+    "price": 3800000,
+    "shortDescription": "Указана ориентировочная стоимость строительства.",
+    "description": "Указана ориентировочная стоимость строительства.\n\nТочный расчет выполняется индивидуально с учетом выбранной комплектации и особенностей участка.",
+    "coverImage": "https://domocentr.pro/assets/cache/images/assets/galleries/548/generated-image-june-26-2026-12_57pm-500x375-7e2.jpg",
+    "gallery": [
+      "https://domocentr.pro/assets/cache/images/assets/galleries/548/generated-image-june-26-2026-12_50pm-x-d34.webp",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/548/generated-image-june-26-2026-12_50pm-500x375-7e2.jpg",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/548/generated-image-june-26-2026-12_50pm-500x375-6d1.webp",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/548/generated-image-june-26-2026-12_54pm-x-d34.webp"
+    ],
+    "floorPlans": [
+      "https://domocentr.pro/assets/cache/images/assets/galleries/548/generated-image-june-26-2026-12_57pm-500x375-7e2.jpg",
+      "https://domocentr.pro/assets/cache/images/proekty/kommintern-eskiz_page-0003-x-d34.webp",
+      "https://domocentr.pro/assets/cache/images/proekty/kommintern-eskiz_page-0003-500x375-5ca.webp"
+    ],
+    "isPublished": false,
+    "createdAt": "2026-12-12T09:49:27+00:00"
+  },
+  {
+    "id": 8,
+    "slug": "og-130",
+    "title": "OG-130",
+    "technology": "gazobeton",
+    "area": null,
+    "floors": null,
+    "price": 8200000,
+    "shortDescription": "Указана ориентировочная стоимость строительства.",
+    "description": "Указана ориентировочная стоимость строительства.\n\nТочный расчет выполняется индивидуально с учетом выбранной комплектации и особенностей участка.",
+    "coverImage": "https://domocentr.pro/assets/cache/images/assets/galleries/562/generated-image-july-31-2026-5_18am-500x375-7e2.jpg",
+    "gallery": [
+      "https://domocentr.pro/assets/cache/images/assets/galleries/562/generated-image-july-31-2026-5_13am-x-d34.webp",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/562/generated-image-july-31-2026-5_13am-500x375-7e2.jpg",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/562/generated-image-july-31-2026-5_13am-500x375-6d1.webp",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/562/generated-image-july-31-2026-5_18am-x-d34.webp"
+    ],
+    "floorPlans": [
+      "https://domocentr.pro/assets/cache/images/assets/galleries/562/generated-image-july-31-2026-5_46am-500x375-7e2.jpg",
+      "https://domocentr.pro/assets/cache/images/video/yaroslavgbbdubki-eskiz_page-0003-x-d34.webp",
+      "https://domocentr.pro/assets/cache/images/video/yaroslavgbbdubki-eskiz_page-0003-500x375-5ca.webp"
+    ],
+    "isPublished": false,
+    "createdAt": "2026-12-12T09:49:29+00:00"
+  },
+  {
+    "id": 9,
+    "slug": "sd-97",
+    "title": "SD-97",
+    "technology": "sip",
+    "area": null,
+    "floors": null,
+    "price": 4200000,
+    "shortDescription": "Указана ориентировочная стоимость строительства.",
+    "description": "Указана ориентировочная стоимость строительства.\n\nТочный расчет выполняется индивидуально с учетом выбранной комплектации и особенностей участка.",
+    "coverImage": "https://domocentr.pro/assets/cache/images/assets/galleries/486/use_the_uploaded_202602171035-500x375-bfc.jpeg",
+    "gallery": [
+      "https://domocentr.pro/assets/cache/images/assets/galleries/486/image_202602171036-x-d34.webp",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/486/image_202602171036-500x375-bfc.jpeg",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/486/image_202602171036-500x375-6d1.webp",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/486/image_202602171039-x-d34.webp"
+    ],
+    "floorPlans": [
+      "https://domocentr.pro/assets/cache/images/assets/galleries/486/use_the_uploaded_202602171035-500x375-bfc.jpeg",
+      "https://domocentr.pro/assets/cache/images/proekty/alla-i-igor-sd-97/allaigorsip-eskiz_page-0003-x-d34.webp",
+      "https://domocentr.pro/assets/cache/images/proekty/alla-i-igor-sd-97/allaigorsip-eskiz_page-0003-500x375-5ca.webp",
+      "https://domocentr.pro/assets/cache/images/proekty/alla-i-igor-sd-97/allaigorsip-eskiz_page-0004-x-d34.webp",
+      "https://domocentr.pro/assets/cache/images/proekty/alla-i-igor-sd-97/allaigorsip-eskiz_page-0004-500x375-5ca.webp"
+    ],
+    "isPublished": false,
+    "createdAt": "2026-12-12T09:49:32+00:00"
+  },
+  {
+    "id": 10,
+    "slug": "os-85",
+    "title": "OS-79",
+    "technology": "sip",
+    "area": null,
+    "floors": 1,
+    "price": 4700000,
+    "shortDescription": "Указана ориентировочная стоимость строительства.",
+    "description": "Указана ориентировочная стоимость строительства.\n\nТочный расчет выполняется индивидуально с учетом выбранной комплектации и особенностей участка.",
+    "coverImage": "https://domocentr.pro/assets/cache/images/assets/galleries/497/house_facade_gray_tile_778fb07878-500x375-bfc.jpeg",
+    "gallery": [
+      "https://domocentr.pro/assets/cache/images/assets/galleries/497/house_facade_gray_tile_b89c2d3291-x-d34.webp",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/497/house_facade_gray_tile_b89c2d3291-500x375-bfc.jpeg",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/497/house_facade_gray_tile_b89c2d3291-500x375-6d1.webp",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/497/house_facade_gray_tile_d364a805a4-x-d34.webp"
+    ],
+    "floorPlans": [
+      "https://domocentr.pro/assets/cache/images/assets/galleries/497/house_facade_gray_tile_778fb07878-500x375-bfc.jpeg",
+      "https://domocentr.pro/assets/cache/images/proekty/denisvorobyovka-eskiz_page-0003-x-d34.webp",
+      "https://domocentr.pro/assets/cache/images/proekty/denisvorobyovka-eskiz_page-0003-500x375-5ca.webp"
+    ],
+    "isPublished": false,
+    "createdAt": "2026-12-12T09:49:34+00:00"
+  },
+  {
+    "id": 11,
+    "slug": "os-136",
+    "title": "OS-136",
+    "technology": "sip",
+    "area": null,
+    "floors": 1,
+    "price": 5900000,
+    "shortDescription": "Указана ориентировочная стоимость строительства.",
+    "description": "Указана ориентировочная стоимость строительства.\n\nТочный расчет выполняется индивидуально с учетом выбранной комплектации и особенностей участка.",
+    "coverImage": "https://domocentr.pro/assets/cache/images/assets/galleries/493/generated-image-november-20-2025-2_33pm-500x375-116.png",
+    "gallery": [
+      "https://domocentr.pro/assets/cache/images/assets/galleries/493/generated-image-november-20-2025-2_24pm-x-d34.webp",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/493/generated-image-november-20-2025-2_24pm-500x375-116.png",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/493/generated-image-november-20-2025-2_24pm-500x375-6d1.webp",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/493/generated-image-november-20-2025-2_29pm-x-d34.webp"
+    ],
+    "floorPlans": [
+      "https://domocentr.pro/assets/cache/images/assets/galleries/493/generated-image-november-20-2025-2_44pm-500x375-116.png",
+      "https://domocentr.pro/assets/cache/images/proekty/maksimkumyska/maksimkumyska-plany_page-0001-x-d34.webp",
+      "https://domocentr.pro/assets/cache/images/proekty/maksimkumyska/maksimkumyska-plany_page-0001-500x375-5ca.webp"
+    ],
+    "isPublished": false,
+    "createdAt": "2026-12-12T09:49:36+00:00"
+  },
+  {
+    "id": 12,
+    "slug": "os-86",
+    "title": "OS-86",
+    "technology": "sip",
+    "area": null,
+    "floors": 1,
+    "price": 3700000,
+    "shortDescription": "Указана ориентировочная стоимость строительства.",
+    "description": "Указана ориентировочная стоимость строительства.\n\nТочный расчет выполняется индивидуально с учетом выбранной комплектации и особенностей участка.",
+    "coverImage": "https://domocentr.pro/assets/cache/images/assets/galleries/517/img8-500x375-7e2.jpg",
+    "gallery": [
+      "https://domocentr.pro/assets/cache/images/assets/galleries/517/img7-x-d34.webp",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/517/img7-500x375-7e2.jpg",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/517/img7-500x375-6d1.webp",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/517/img8-x-d34.webp"
+    ],
+    "floorPlans": [
+      "https://domocentr.pro/assets/cache/images/assets/galleries/517/img12-500x375-7e2.jpg",
+      "https://domocentr.pro/assets/cache/images/proekty/igorrenata-eskiz_pages-to-jpg-0003-x-d34.webp",
+      "https://domocentr.pro/assets/cache/images/proekty/igorrenata-eskiz_pages-to-jpg-0003-500x375-5ca.webp"
+    ],
+    "isPublished": false,
+    "createdAt": "2026-12-12T09:49:38+00:00"
+  },
+  {
+    "id": 13,
+    "slug": "d-72",
+    "title": "D-72",
+    "technology": "sip",
+    "area": null,
+    "floors": 2,
+    "price": 3900000,
+    "shortDescription": "Указана ориентировочная стоимость строительства.",
+    "description": "Указана ориентировочная стоимость строительства.\n\nТочный расчет выполняется индивидуально с учетом выбранной комплектации и особенностей участка.",
+    "coverImage": "https://domocentr.pro/assets/cache/images/assets/galleries/489/use_the_uploaded_202512252004-500x375-bfc.jpeg",
+    "gallery": [
+      "https://domocentr.pro/assets/cache/images/assets/galleries/489/image_202512252007-x-d34.webp",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/489/image_202512252007-500x375-bfc.jpeg",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/489/image_202512252007-500x375-6d1.webp",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/489/use_the_uploaded_202512252003-x-d34.webp"
+    ],
+    "floorPlans": [
+      "https://domocentr.pro/assets/cache/images/assets/galleries/489/use_the_uploaded_202512252006-500x375-bfc.jpeg",
+      "https://domocentr.pro/assets/cache/images/proekty/vorobevkadlyadomru/vorobyovka-dlya-domru_page-0001-x-d34.webp",
+      "https://domocentr.pro/assets/cache/images/proekty/vorobevkadlyadomru/vorobyovka-dlya-domru_page-0001-500x375-5ca.webp",
+      "https://domocentr.pro/assets/cache/images/proekty/vorobevkadlyadomru/vorobyovka-dlya-domru_page-0002-x-d34.webp",
+      "https://domocentr.pro/assets/cache/images/proekty/vorobevkadlyadomru/vorobyovka-dlya-domru_page-0002-500x375-5ca.webp"
+    ],
+    "isPublished": false,
+    "createdAt": "2026-12-12T09:49:40+00:00"
+  },
+  {
+    "id": 14,
+    "slug": "os-84",
+    "title": "OS-84",
+    "technology": "sip",
+    "area": null,
+    "floors": 1,
+    "price": 3400000,
+    "shortDescription": "Указана ориентировочная стоимость строительства.",
+    "description": "Указана ориентировочная стоимость строительства.\n\nТочный расчет выполняется индивидуально с учетом выбранной комплектации и особенностей участка.",
+    "coverImage": "https://domocentr.pro/assets/cache/images/assets/galleries/523/generated-image-may-30-2026-2_49am-500x375-7e2.jpg",
+    "gallery": [
+      "https://domocentr.pro/assets/cache/images/assets/galleries/523/generated-image-may-30-2026-2_37am-x-d34.webp",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/523/generated-image-may-30-2026-2_37am-500x375-7e2.jpg",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/523/generated-image-may-30-2026-2_37am-500x375-6d1.webp",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/523/generated-image-may-30-2026-2_41am-x-d34.webp"
+    ],
+    "floorPlans": [
+      "https://domocentr.pro/assets/cache/images/assets/galleries/523/generated-image-may-30-2026-2_49am-500x375-7e2.jpg",
+      "https://domocentr.pro/assets/cache/images/proekty/konstantinkumyskasip-eskiz_page-0003-x-d34.webp",
+      "https://domocentr.pro/assets/cache/images/proekty/konstantinkumyskasip-eskiz_page-0003-500x375-5ca.webp"
+    ],
+    "isPublished": false,
+    "createdAt": "2026-12-12T09:49:42+00:00"
+  },
+  {
+    "id": 15,
+    "slug": "os-87",
+    "title": "OS-87",
+    "technology": "sip",
+    "area": null,
+    "floors": 1,
+    "price": 4100000,
+    "shortDescription": "Указана ориентировочная стоимость строительства.",
+    "description": "Указана ориентировочная стоимость строительства.\n\nТочный расчет выполняется индивидуально с учетом выбранной комплектации и особенностей участка.",
+    "coverImage": "https://domocentr.pro/assets/cache/images/assets/galleries/522/generated-image-may-30-2026-2_21am-500x375-7e2.jpg",
+    "gallery": [
+      "https://domocentr.pro/assets/cache/images/assets/galleries/522/generated-image-may-30-2026-2_21am-x-d34.webp",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/522/generated-image-may-30-2026-2_21am-500x375-7e2.jpg",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/522/generated-image-may-30-2026-2_21am-500x375-6d1.webp",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/522/generated-image-may-30-2026-2_23am-x-d34.webp"
+    ],
+    "floorPlans": [
+      "https://domocentr.pro/assets/cache/images/assets/galleries/522/generated-image-may-30-2026-2_30am-500x375-7e2.jpg",
+      "https://domocentr.pro/assets/cache/images/proekty/ekaterinatatishhevosip-eskiz_page-0003-x-d34.webp",
+      "https://domocentr.pro/assets/cache/images/proekty/ekaterinatatishhevosip-eskiz_page-0003-500x375-5ca.webp"
+    ],
+    "isPublished": false,
+    "createdAt": "2026-12-12T09:49:44+00:00"
+  },
+  {
+    "id": 16,
+    "slug": "ob-113",
+    "title": "OB-113",
+    "technology": "sip",
+    "area": null,
+    "floors": 1,
+    "price": 3900000,
+    "shortDescription": "Указана ориентировочная стоимость строительства.",
+    "description": "Указана ориентировочная стоимость строительства.\n\nТочный расчет выполняется индивидуально с учетом выбранной комплектации и особенностей участка.",
+    "coverImage": "https://domocentr.pro/assets/cache/images/assets/galleries/524/generated-image-may-30-2026-3_04am-500x375-7e2.jpg",
+    "gallery": [
+      "https://domocentr.pro/assets/cache/images/assets/galleries/524/generated-image-may-30-2026-2_57am-x-d34.webp",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/524/generated-image-may-30-2026-2_57am-500x375-7e2.jpg",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/524/generated-image-may-30-2026-2_57am-500x375-6d1.webp",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/524/generated-image-may-30-2026-2_59am-x-d34.webp"
+    ],
+    "floorPlans": [
+      "https://domocentr.pro/assets/cache/images/assets/galleries/524/generated-image-may-30-2026-3_04am-500x375-7e2.jpg",
+      "https://domocentr.pro/assets/cache/images/proekty/stanislavmergachyovka-v2-eskiz_page-0004-x-d34.webp",
+      "https://domocentr.pro/assets/cache/images/proekty/stanislavmergachyovka-v2-eskiz_page-0004-500x375-5ca.webp"
+    ],
+    "isPublished": false,
+    "createdAt": "2026-12-12T09:49:46+00:00"
+  },
+  {
+    "id": 17,
+    "slug": "os-89",
+    "title": "OS-89",
+    "technology": "sip",
+    "area": null,
+    "floors": 1,
+    "price": 3600000,
+    "shortDescription": "Указана ориентировочная стоимость строительства.",
+    "description": "Указана ориентировочная стоимость строительства.\n\nТочный расчет выполняется индивидуально с учетом выбранной комплектации и особенностей участка.",
+    "coverImage": "https://domocentr.pro/assets/cache/images/assets/galleries/525/generated-image-may-30-2026-1_26am-500x375-7e2.jpg",
+    "gallery": [
+      "https://domocentr.pro/assets/cache/images/assets/galleries/525/generated-image-may-30-2026-1_17am-x-d34.webp",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/525/generated-image-may-30-2026-1_17am-500x375-7e2.jpg",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/525/generated-image-may-30-2026-1_17am-500x375-6d1.webp",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/525/generated-image-may-30-2026-1_19am-x-d34.webp"
+    ],
+    "floorPlans": [
+      "https://domocentr.pro/assets/cache/images/assets/galleries/525/generated-image-may-30-2026-1_26am-500x375-7e2.jpg",
+      "https://domocentr.pro/assets/cache/images/proekty/ternovkagagarina-eskiz_page-0008-x-d34.webp",
+      "https://domocentr.pro/assets/cache/images/proekty/ternovkagagarina-eskiz_page-0008-500x375-5ca.webp"
+    ],
+    "isPublished": false,
+    "createdAt": "2026-12-12T09:49:47+00:00"
+  },
+  {
+    "id": 18,
+    "slug": "os-92",
+    "title": "OS-92",
+    "technology": "sip",
+    "area": null,
+    "floors": 1,
+    "price": 4300000,
+    "shortDescription": "Указана ориентировочная стоимость строительства.",
+    "description": "Указана ориентировочная стоимость строительства.\n\nТочный расчет выполняется индивидуально с учетом выбранной комплектации и особенностей участка.",
+    "coverImage": "https://domocentr.pro/assets/cache/images/assets/galleries/526/img12-500x375-7e2.jpg",
+    "gallery": [
+      "https://domocentr.pro/assets/cache/images/assets/galleries/526/img7-x-d34.webp",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/526/img7-500x375-7e2.jpg",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/526/img7-500x375-6d1.webp",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/526/img8-x-d34.webp"
+    ],
+    "floorPlans": [
+      "https://domocentr.pro/assets/cache/images/assets/galleries/526/img12-500x375-7e2.jpg",
+      "https://domocentr.pro/assets/cache/images/proekty/slivovaya-eskiz_pages-to-jpg-0003-x-d34.webp",
+      "https://domocentr.pro/assets/cache/images/proekty/slivovaya-eskiz_pages-to-jpg-0003-500x375-5ca.webp"
+    ],
+    "isPublished": false,
+    "createdAt": "2026-12-12T09:49:49+00:00"
+  },
+  {
+    "id": 19,
+    "slug": "ds-107",
+    "title": "DS-107",
+    "technology": "sip",
+    "area": null,
+    "floors": 2,
+    "price": 4100000,
+    "shortDescription": "Указана ориентировочная стоимость строительства.",
+    "description": "Указана ориентировочная стоимость строительства.\n\nТочный расчет выполняется индивидуально с учетом выбранной комплектации и особенностей участка.",
+    "coverImage": "https://domocentr.pro/assets/cache/images/assets/galleries/505/img8-500x375-7e2.jpg",
+    "gallery": [
+      "https://domocentr.pro/assets/cache/images/assets/galleries/505/img8-x-d34.webp",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/505/img8-500x375-7e2.jpg",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/505/img8-500x375-6d1.webp",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/505/img7-x-d34.webp"
+    ],
+    "floorPlans": [
+      "https://domocentr.pro/assets/cache/images/assets/galleries/505/img12-500x375-7e2.jpg",
+      "https://domocentr.pro/assets/cache/images/proekty/bolshojsemhozovskij/bolshojsemhozovskij-eskiz_page-0003-x-d34.webp",
+      "https://domocentr.pro/assets/cache/images/proekty/bolshojsemhozovskij/bolshojsemhozovskij-eskiz_page-0003-500x375-5ca.webp",
+      "https://domocentr.pro/assets/cache/images/proekty/bolshojsemhozovskij/bolshojsemhozovskij-eskiz_page-0004-x-d34.webp",
+      "https://domocentr.pro/assets/cache/images/proekty/bolshojsemhozovskij/bolshojsemhozovskij-eskiz_page-0004-500x375-5ca.webp"
+    ],
+    "isPublished": false,
+    "createdAt": "2026-12-12T09:49:52+00:00"
+  },
+  {
+    "id": 20,
+    "slug": "os-140",
+    "title": "OS-140",
+    "technology": "sip",
+    "area": null,
+    "floors": 1,
+    "price": 6100000,
+    "shortDescription": "Указана ориентировочная стоимость строительства.",
+    "description": "Указана ориентировочная стоимость строительства.\n\nТочный расчет выполняется индивидуально с учетом выбранной комплектации и особенностей участка.",
+    "coverImage": "https://domocentr.pro/assets/cache/images/assets/galleries/564/house_facade_with_202604170822-500x375-bfc.jpeg",
+    "gallery": [
+      "https://domocentr.pro/assets/cache/images/assets/galleries/564/house_facade_with_202604170617-x-d34.webp",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/564/house_facade_with_202604170617-500x375-bfc.jpeg",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/564/house_facade_with_202604170617-500x375-6d1.webp",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/564/snegozaderzhivayushhie_ustrojstva_na_202604170824-x-d34.webp"
+    ],
+    "floorPlans": [
+      "https://domocentr.pro/assets/cache/images/assets/galleries/564/house_facade_with_202604170822-500x375-bfc.jpeg"
+    ],
+    "isPublished": false,
+    "createdAt": "2026-12-12T09:49:54+00:00"
+  },
+  {
+    "id": 21,
+    "slug": "os-203",
+    "title": "OS-203",
+    "technology": "sip",
+    "area": null,
+    "floors": 1,
+    "price": 7100000,
+    "shortDescription": "Указана ориентировочная стоимость строительства.",
+    "description": "Указана ориентировочная стоимость строительства.\n\nТочный расчет выполняется индивидуально с учетом выбранной комплектации и особенностей участка.",
+    "coverImage": "https://domocentr.pro/assets/cache/images/assets/galleries/528/img11-500x375-7e2.jpg",
+    "gallery": [
+      "https://domocentr.pro/assets/cache/images/assets/galleries/528/img7-x-d34.webp",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/528/img7-500x375-7e2.jpg",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/528/img7-500x375-6d1.webp",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/528/img8-x-d34.webp"
+    ],
+    "floorPlans": [
+      "https://domocentr.pro/assets/cache/images/assets/galleries/528/img12-500x375-7e2.jpg",
+      "https://domocentr.pro/assets/cache/images/proekty/sntladya-eskiz_page-0003-x-d34.webp",
+      "https://domocentr.pro/assets/cache/images/proekty/sntladya-eskiz_page-0003-500x375-5ca.webp"
+    ],
+    "isPublished": false,
+    "createdAt": "2026-12-12T09:49:55+00:00"
+  },
+  {
+    "id": 22,
+    "slug": "orion",
+    "title": "Орион",
+    "technology": "sip",
+    "area": null,
+    "floors": 2,
+    "price": 3500000,
+    "shortDescription": "Указана ориентировочная стоимость строительства.",
+    "description": "Указана ориентировочная стоимость строительства.\n\nТочный расчет выполняется индивидуально с учетом выбранной комплектации и особенностей участка.",
+    "coverImage": "https://domocentr.pro/assets/cache/images/assets/galleries/218/use_the_uploaded_202601081555-500x375-bfc.jpeg",
+    "gallery": [
+      "https://domocentr.pro/assets/cache/images/assets/galleries/218/use_the_uploaded_202601081551-x-d34.webp",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/218/use_the_uploaded_202601081551-500x375-bfc.jpeg",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/218/use_the_uploaded_202601081551-500x375-6d1.webp",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/218/use_the_uploaded_202601081553-x-d34.webp"
+    ],
+    "floorPlans": [
+      "https://domocentr.pro/assets/cache/images/assets/galleries/218/use_the_uploaded_202601081555-500x375-bfc.jpeg",
+      "https://domocentr.pro/assets/cache/images/gruppa-10_page-0001-x-d34.webp",
+      "https://domocentr.pro/assets/cache/images/gruppa-10_page-0001-500x375-5ca.webp",
+      "https://domocentr.pro/assets/cache/images/gruppa-10_page-0002-x-d34.webp",
+      "https://domocentr.pro/assets/cache/images/gruppa-10_page-0002-500x375-5ca.webp"
+    ],
+    "isPublished": false,
+    "createdAt": "2026-12-12T09:49:57+00:00"
+  },
+  {
+    "id": 23,
+    "slug": "niagara",
+    "title": "Ниагара",
+    "technology": "sip",
+    "area": null,
+    "floors": null,
+    "price": 6100000,
+    "shortDescription": "Указана ориентировочная стоимость строительства.",
+    "description": "Указана ориентировочная стоимость строительства.\n\nТочный расчет выполняется индивидуально с учетом выбранной комплектации и особенностей участка.",
+    "coverImage": "https://domocentr.pro/assets/cache/images/assets/galleries/335/use_the_uploaded_202602180953-500x375-bfc.jpeg",
+    "gallery": [
+      "https://domocentr.pro/assets/cache/images/assets/galleries/335/use_the_uploaded_202602180953-1-x-d34.webp",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/335/use_the_uploaded_202602180953-1-500x375-bfc.jpeg",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/335/use_the_uploaded_202602180953-1-500x375-6d1.webp",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/335/use_the_uploaded_202602180953-x-d34.webp"
+    ],
+    "floorPlans": [
+      "https://domocentr.pro/assets/cache/images/assets/galleries/335/use_the_uploaded_202602180956-500x375-bfc.jpeg",
+      "https://domocentr.pro/assets/cache/images/niagaraushp-plan_page-0005-x-d34.webp",
+      "https://domocentr.pro/assets/cache/images/niagaraushp-plan_page-0005-500x375-5ca.webp",
+      "https://domocentr.pro/assets/cache/images/niagaraushp-plan_page-0006-x-d34.webp",
+      "https://domocentr.pro/assets/cache/images/niagaraushp-plan_page-0006-500x375-5ca.webp"
+    ],
+    "isPublished": false,
+    "createdAt": "2026-12-12T09:49:59+00:00"
+  },
+  {
+    "id": 24,
+    "slug": "ds-142",
+    "title": "DS-142",
+    "technology": "sip",
+    "area": null,
+    "floors": null,
+    "price": 6000000,
+    "shortDescription": "Указана ориентировочная стоимость строительства.",
+    "description": "Указана ориентировочная стоимость строительства.\n\nТочный расчет выполняется индивидуально с учетом выбранной комплектации и особенностей участка.",
+    "coverImage": "https://domocentr.pro/assets/cache/images/assets/galleries/538/img16-500x375-7e2.jpg",
+    "gallery": [
+      "https://domocentr.pro/assets/cache/images/assets/galleries/538/img19-x-d34.webp",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/538/img19-500x375-7e2.jpg",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/538/img19-500x375-6d1.webp",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/538/img20-x-d34.webp"
+    ],
+    "floorPlans": [
+      "https://domocentr.pro/assets/cache/images/assets/galleries/538/img16-500x375-7e2.jpg",
+      "https://domocentr.pro/assets/cache/images/proekty/dachiurickogo-eskiz-1_page-0006-x-d34.webp",
+      "https://domocentr.pro/assets/cache/images/proekty/dachiurickogo-eskiz-1_page-0006-500x375-5ca.webp",
+      "https://domocentr.pro/assets/cache/images/proekty/dachiurickogo-eskiz-1_page-0007-x-d34.webp",
+      "https://domocentr.pro/assets/cache/images/proekty/dachiurickogo-eskiz-1_page-0007-500x375-5ca.webp"
+    ],
+    "isPublished": false,
+    "createdAt": "2026-12-12T09:50:03+00:00"
+  },
+  {
+    "id": 25,
+    "slug": "og-143",
+    "title": "OG-143",
+    "technology": "gazobeton",
+    "area": null,
+    "floors": 1,
+    "price": 6300000,
+    "shortDescription": "Указана ориентировочная стоимость строительства.",
+    "description": "Указана ориентировочная стоимость строительства.\n\nТочный расчет выполняется индивидуально с учетом выбранной комплектации и особенностей участка.",
+    "coverImage": "https://domocentr.pro/assets/cache/images/assets/galleries/645/img8-500x375-7e2.jpg",
+    "gallery": [
+      "https://domocentr.pro/assets/cache/images/assets/galleries/645/img7-x-d34.webp",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/645/img7-500x375-7e2.jpg",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/645/img7-500x375-6d1.webp",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/645/img8-x-d34.webp"
+    ],
+    "floorPlans": [
+      "https://domocentr.pro/assets/cache/images/assets/galleries/645/img12-500x375-7e2.jpg",
+      "https://domocentr.pro/assets/cache/images/proekty/planirovki15.11/andrejshumov-eskiz_page-0004-x-d34.webp",
+      "https://domocentr.pro/assets/cache/images/proekty/planirovki15.11/andrejshumov-eskiz_page-0004-500x375-5ca.webp"
+    ],
+    "isPublished": false,
+    "createdAt": "2026-12-12T09:50:06+00:00"
+  },
+  {
+    "id": 26,
+    "slug": "topaz",
+    "title": "Топаз",
+    "technology": "sip",
+    "area": null,
+    "floors": 1,
+    "price": 2700000,
+    "shortDescription": "Указана ориентировочная стоимость строительства.",
+    "description": "Указана ориентировочная стоимость строительства.\n\nТочный расчет выполняется индивидуально с учетом выбранной комплектации и особенностей участка.",
+    "coverImage": "https://domocentr.pro/assets/cache/images/assets/galleries/228/img7-500x375-7e2.jpg",
+    "gallery": [
+      "https://domocentr.pro/assets/cache/images/assets/galleries/228/img11-x-d34.webp",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/228/img11-500x375-7e2.jpg",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/228/img11-500x375-6d1.webp",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/228/img12-x-d34.webp"
+    ],
+    "floorPlans": [
+      "https://domocentr.pro/assets/cache/images/assets/galleries/228/img7-500x375-7e2.jpg",
+      "https://domocentr.pro/assets/cache/images/proekty/annasmirnovskoe-eskiz_page-0004-x-d34.webp",
+      "https://domocentr.pro/assets/cache/images/proekty/annasmirnovskoe-eskiz_page-0004-500x375-5ca.webp"
+    ],
+    "isPublished": false,
+    "createdAt": "2026-12-12T09:50:08+00:00"
+  },
+  {
+    "id": 27,
+    "slug": "os-186",
+    "title": "OS-186",
+    "technology": "sip",
+    "area": null,
+    "floors": 1,
+    "price": 6500000,
+    "shortDescription": "Указана ориентировочная стоимость строительства.",
+    "description": "Указана ориентировочная стоимость строительства.\n\nТочный расчет выполняется индивидуально с учетом выбранной комплектации и особенностей участка.",
+    "coverImage": "https://domocentr.pro/assets/cache/images/assets/galleries/644/img8-500x375-7e2.jpg",
+    "gallery": [
+      "https://domocentr.pro/assets/cache/images/assets/galleries/644/img7-x-d34.webp",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/644/img7-500x375-7e2.jpg",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/644/img7-500x375-6d1.webp",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/644/img8-x-d34.webp"
+    ],
+    "floorPlans": [
+      "https://domocentr.pro/assets/cache/images/assets/galleries/644/img12-500x375-7e2.jpg",
+      "https://domocentr.pro/assets/cache/images/proekty/planirovki15.11/toshhevyesip_db-eskizv2_page-0003-x-d34.webp",
+      "https://domocentr.pro/assets/cache/images/proekty/planirovki15.11/toshhevyesip_db-eskizv2_page-0003-500x375-5ca.webp"
+    ],
+    "isPublished": false,
+    "createdAt": "2026-12-12T09:50:11+00:00"
+  },
+  {
+    "id": 28,
+    "slug": "os-72",
+    "title": "OS-72",
+    "technology": "sip",
+    "area": null,
+    "floors": 1,
+    "price": 3600000,
+    "shortDescription": "Указана ориентировочная стоимость строительства.",
+    "description": "Указана ориентировочная стоимость строительства.\n\nТочный расчет выполняется индивидуально с учетом выбранной комплектации и особенностей участка.",
+    "coverImage": "https://domocentr.pro/assets/cache/images/assets/galleries/643/img7-500x375-7e2.jpg",
+    "gallery": [
+      "https://domocentr.pro/assets/cache/images/assets/galleries/643/img7-x-d34.webp",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/643/img7-500x375-7e2.jpg",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/643/img7-500x375-6d1.webp",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/643/img8-x-d34.webp"
+    ],
+    "floorPlans": [
+      "https://domocentr.pro/assets/cache/images/assets/galleries/643/img8-500x375-7e2.jpg",
+      "https://domocentr.pro/assets/cache/images/proekty/planirovki15.11/7yadachnayav2-eskiz_page-0004-x-d34.webp",
+      "https://domocentr.pro/assets/cache/images/proekty/planirovki15.11/7yadachnayav2-eskiz_page-0004-500x375-5ca.webp"
+    ],
+    "isPublished": false,
+    "createdAt": "2026-12-12T09:50:13+00:00"
+  },
+  {
+    "id": 29,
+    "slug": "os-126",
+    "title": "OS-126",
+    "technology": "sip",
+    "area": null,
+    "floors": 1,
+    "price": 4900000,
+    "shortDescription": "Указана ориентировочная стоимость строительства.",
+    "description": "Указана ориентировочная стоимость строительства.\n\nТочный расчет выполняется индивидуально с учетом выбранной комплектации и особенностей участка.",
+    "coverImage": "https://domocentr.pro/assets/cache/images/assets/galleries/642/img8-500x375-7e2.jpg",
+    "gallery": [
+      "https://domocentr.pro/assets/cache/images/assets/galleries/642/img7-x-d34.webp",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/642/img7-500x375-7e2.jpg",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/642/img7-500x375-6d1.webp",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/642/img11-x-d34.webp"
+    ],
+    "floorPlans": [
+      "https://domocentr.pro/assets/cache/images/assets/galleries/642/img8-500x375-7e2.jpg",
+      "https://domocentr.pro/assets/cache/images/proekty/planirovki15.11/kumyskaartur-eskiz_pages-to-jpg-0003-x-d34.webp",
+      "https://domocentr.pro/assets/cache/images/proekty/planirovki15.11/kumyskaartur-eskiz_pages-to-jpg-0003-500x375-5ca.webp"
+    ],
+    "isPublished": false,
+    "createdAt": "2026-12-12T09:50:15+00:00"
+  },
+  {
+    "id": 30,
+    "slug": "os-90",
+    "title": "OS-90",
+    "technology": "sip",
+    "area": null,
+    "floors": 1,
+    "price": 4300000,
+    "shortDescription": "Указана ориентировочная стоимость строительства.",
+    "description": "Указана ориентировочная стоимость строительства.\n\nТочный расчет выполняется индивидуально с учетом выбранной комплектации и особенностей участка.",
+    "coverImage": "https://domocentr.pro/assets/cache/images/assets/galleries/569/generated-image-august-18-2026-9_17pm-500x375-7e2.jpg",
+    "gallery": [
+      "https://domocentr.pro/assets/cache/images/assets/galleries/569/generated-image-august-18-2026-9_14pm-x-d34.webp",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/569/generated-image-august-18-2026-9_14pm-500x375-7e2.jpg",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/569/generated-image-august-18-2026-9_14pm-500x375-6d1.webp",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/569/generated-image-august-18-2026-9_17pm-x-d34.webp"
+    ],
+    "floorPlans": [
+      "https://domocentr.pro/assets/cache/images/assets/galleries/569/generated-image-august-18-2026-9_29pm-500x375-7e2.jpg",
+      "https://domocentr.pro/assets/cache/images/video/yurijstorozhyovka-eskiz_page-0003-x-d34.webp",
+      "https://domocentr.pro/assets/cache/images/video/yurijstorozhyovka-eskiz_page-0003-500x375-5ca.webp"
+    ],
+    "isPublished": false,
+    "createdAt": "2026-12-12T09:50:17+00:00"
+  },
+  {
+    "id": 31,
+    "slug": "os-163",
+    "title": "OS-163",
+    "technology": "sip",
+    "area": null,
+    "floors": null,
+    "price": 5900000,
+    "shortDescription": "Указана ориентировочная стоимость строительства.",
+    "description": "Указана ориентировочная стоимость строительства.\n\nТочный расчет выполняется индивидуально с учетом выбранной комплектации и особенностей участка.",
+    "coverImage": "https://domocentr.pro/assets/cache/images/assets/galleries/622/generated-image-september-22-2026-12_44pm-500x375-7e2.jpg",
+    "gallery": [
+      "https://domocentr.pro/assets/cache/images/assets/galleries/622/generated-image-september-22-2026-12_31pm-x-d34.webp",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/622/generated-image-september-22-2026-12_31pm-500x375-7e2.jpg",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/622/generated-image-september-22-2026-12_31pm-500x375-6d1.webp",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/622/generated-image-september-22-2026-12_38pm-x-d34.webp"
+    ],
+    "floorPlans": [
+      "https://domocentr.pro/assets/cache/images/assets/galleries/622/generated-image-september-22-2026-12_49pm-500x375-7e2.jpg"
+    ],
+    "isPublished": false,
+    "createdAt": "2026-12-12T09:50:19+00:00"
+  },
+  {
+    "id": 32,
+    "slug": "ok-288",
+    "title": "OK-288",
+    "technology": null,
+    "area": null,
+    "floors": null,
+    "price": 9500000,
+    "shortDescription": "Указана ориентировочная стоимость строительства.",
+    "description": "Указана ориентировочная стоимость строительства.\n\nТочный расчет выполняется индивидуально с учетом выбранной комплектации и особенностей участка.",
+    "coverImage": "https://domocentr.pro/assets/cache/images/assets/galleries/620/generated-image-august-11-2026-3_20am-500x375-7e2.jpg",
+    "gallery": [
+      "https://domocentr.pro/assets/cache/images/assets/galleries/620/generated-image-august-11-2026-3_14am-x-d34.webp",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/620/generated-image-august-11-2026-3_14am-500x375-7e2.jpg",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/620/generated-image-august-11-2026-3_14am-500x375-6d1.webp",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/620/generated-image-august-11-2026-3_20am-x-d34.webp"
+    ],
+    "floorPlans": [
+      "https://domocentr.pro/assets/cache/images/assets/galleries/620/generated-image-august-11-2026-3_33am-500x375-7e2.jpg",
+      "https://domocentr.pro/assets/cache/images/blog/blog4/podsosenki-balakovo-eskiz_page-0003-x-d34.webp",
+      "https://domocentr.pro/assets/cache/images/blog/blog4/podsosenki-balakovo-eskiz_page-0003-500x375-5ca.webp"
+    ],
+    "isPublished": false,
+    "createdAt": "2026-12-12T09:50:21+00:00"
+  },
+  {
+    "id": 33,
+    "slug": "os-62",
+    "title": "OS-62",
+    "technology": "sip",
+    "area": null,
+    "floors": null,
+    "price": 5000000,
+    "shortDescription": "Указана ориентировочная стоимость строительства.",
+    "description": "Указана ориентировочная стоимость строительства.\n\nТочный расчет выполняется индивидуально с учетом выбранной комплектации и особенностей участка.",
+    "coverImage": "https://domocentr.pro/assets/cache/images/assets/galleries/615/img7-500x375-7e2.jpg",
+    "gallery": [
+      "https://domocentr.pro/assets/cache/images/assets/galleries/615/img11-x-d34.webp",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/615/img11-500x375-7e2.jpg",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/615/img11-500x375-6d1.webp",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/615/img12-x-d34.webp"
+    ],
+    "floorPlans": [
+      "https://domocentr.pro/assets/cache/images/assets/galleries/615/img7-500x375-7e2.jpg",
+      "https://domocentr.pro/assets/cache/images/proekty/evgenijoksanasipv5-eskiz_page-0003-x-d34.webp",
+      "https://domocentr.pro/assets/cache/images/proekty/evgenijoksanasipv5-eskiz_page-0003-500x375-5ca.webp",
+      "https://domocentr.pro/assets/cache/images/proekty/evgenijoksanasipv5-eskiz_page-0004-x-d34.webp",
+      "https://domocentr.pro/assets/cache/images/proekty/evgenijoksanasipv5-eskiz_page-0004-500x375-5ca.webp"
+    ],
+    "isPublished": false,
+    "createdAt": "2026-12-12T09:50:24+00:00"
+  },
+  {
+    "id": 34,
+    "slug": "os-146",
+    "title": "OS-146",
+    "technology": "sip",
+    "area": null,
+    "floors": 1,
+    "price": 4500000,
+    "shortDescription": "Указана ориентировочная стоимость строительства.",
+    "description": "Указана ориентировочная стоимость строительства.\n\nТочный расчет выполняется индивидуально с учетом выбранной комплектации и особенностей участка.",
+    "coverImage": "https://domocentr.pro/assets/cache/images/assets/galleries/571/generated-image-august-21-2026-9_36am-500x375-7e2.jpg",
+    "gallery": [
+      "https://domocentr.pro/assets/cache/images/assets/galleries/571/generated-image-august-21-2026-9_36am-x-d34.webp",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/571/generated-image-august-21-2026-9_36am-500x375-7e2.jpg",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/571/generated-image-august-21-2026-9_36am-500x375-6d1.webp",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/571/generated-image-august-21-2026-9_40am-x-d34.webp"
+    ],
+    "floorPlans": [
+      "https://domocentr.pro/assets/cache/images/assets/galleries/571/generated-image-august-21-2026-9_43am-500x375-7e2.jpg",
+      "https://domocentr.pro/assets/cache/images/video/nailzaton-eskiz_page-0001-x-d34.webp",
+      "https://domocentr.pro/assets/cache/images/video/nailzaton-eskiz_page-0001-500x375-5ca.webp"
+    ],
+    "isPublished": false,
+    "createdAt": "2026-12-12T09:50:26+00:00"
+  },
+  {
+    "id": 35,
+    "slug": "ob-73",
+    "title": "OB-73",
+    "technology": null,
+    "area": null,
+    "floors": 1,
+    "price": 2400000,
+    "shortDescription": "Указана ориентировочная стоимость строительства.",
+    "description": "Указана ориентировочная стоимость строительства.\n\nТочный расчет выполняется индивидуально с учетом выбранной комплектации и особенностей участка.",
+    "coverImage": "https://domocentr.pro/assets/cache/images/assets/galleries/531/img7-500x375-7e2.jpg",
+    "gallery": [
+      "https://domocentr.pro/assets/cache/images/assets/galleries/531/img11-x-d34.webp",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/531/img11-500x375-7e2.jpg",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/531/img11-500x375-6d1.webp",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/531/img12-x-d34.webp"
+    ],
+    "floorPlans": [
+      "https://domocentr.pro/assets/cache/images/assets/galleries/531/img7-500x375-7e2.jpg",
+      "https://domocentr.pro/assets/cache/images/proekty/olegboroda-eskiz_page-0003-x-d34.webp",
+      "https://domocentr.pro/assets/cache/images/proekty/olegboroda-eskiz_page-0003-500x375-5ca.webp"
+    ],
+    "isPublished": false,
+    "createdAt": "2026-12-12T09:50:28+00:00"
+  },
+  {
+    "id": 36,
+    "slug": "d-153",
+    "title": "D-153",
+    "technology": null,
+    "area": null,
+    "floors": null,
+    "price": 6100000,
+    "shortDescription": "Указана ориентировочная стоимость строительства.",
+    "description": "Указана ориентировочная стоимость строительства.\n\nТочный расчет выполняется индивидуально с учетом выбранной комплектации и особенностей участка.",
+    "coverImage": "https://domocentr.pro/assets/cache/images/assets/galleries/567/generated-image-august-15-2026-5_13am-500x375-7e2.jpg",
+    "gallery": [
+      "https://domocentr.pro/assets/cache/images/assets/galleries/567/generated-image-august-15-2026-5_13am-x-d34.webp",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/567/generated-image-august-15-2026-5_13am-500x375-7e2.jpg",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/567/generated-image-august-15-2026-5_13am-500x375-6d1.webp",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/567/generated-image-august-15-2026-5_16am-x-d34.webp"
+    ],
+    "floorPlans": [
+      "https://domocentr.pro/assets/cache/images/assets/galleries/567/generated-image-august-15-2026-5_24am-500x375-7e2.jpg",
+      "https://domocentr.pro/assets/cache/images/video/forest-eskiz_page-0003-x-d34.webp",
+      "https://domocentr.pro/assets/cache/images/video/forest-eskiz_page-0003-500x375-5ca.webp",
+      "https://domocentr.pro/assets/cache/images/video/forest-eskiz_page-0004-x-d34.webp",
+      "https://domocentr.pro/assets/cache/images/video/forest-eskiz_page-0004-500x375-5ca.webp"
+    ],
+    "isPublished": false,
+    "createdAt": "2026-12-12T09:50:31+00:00"
+  },
+  {
+    "id": 37,
+    "slug": "os-56",
+    "title": "OS-56",
+    "technology": "sip",
+    "area": null,
+    "floors": 1,
+    "price": 2800000,
+    "shortDescription": "Указана ориентировочная стоимость строительства.",
+    "description": "Указана ориентировочная стоимость строительства.\n\nТочный расчет выполняется индивидуально с учетом выбранной комплектации и особенностей участка.",
+    "coverImage": "https://domocentr.pro/assets/cache/images/assets/galleries/572/generated-image-august-22-2026-2_42am-500x375-7e2.jpg",
+    "gallery": [
+      "https://domocentr.pro/assets/cache/images/assets/galleries/572/generated-image-august-22-2026-2_38am-x-d34.webp",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/572/generated-image-august-22-2026-2_38am-500x375-7e2.jpg",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/572/generated-image-august-22-2026-2_38am-500x375-6d1.webp",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/572/generated-image-august-22-2026-2_42am-x-d34.webp"
+    ],
+    "floorPlans": [
+      "https://domocentr.pro/assets/cache/images/assets/galleries/572/generated-image-august-22-2026-2_49am-500x375-7e2.jpg",
+      "https://domocentr.pro/assets/cache/images/video/maksimsip7h8-eskiz_page-0003-x-d34.webp",
+      "https://domocentr.pro/assets/cache/images/video/maksimsip7h8-eskiz_page-0003-500x375-5ca.webp"
+    ],
+    "isPublished": false,
+    "createdAt": "2026-12-12T09:50:34+00:00"
+  },
+  {
+    "id": 38,
+    "slug": "ob-116",
+    "title": "OB-116",
+    "technology": null,
+    "area": null,
+    "floors": 1,
+    "price": 4900000,
+    "shortDescription": "Указана ориентировочная стоимость строительства.",
+    "description": "Указана ориентировочная стоимость строительства.\n\nТочный расчет выполняется индивидуально с учетом выбранной комплектации и особенностей участка.",
+    "coverImage": "https://domocentr.pro/assets/cache/images/assets/galleries/570/generated-image-august-18-2026-10_32pm-500x375-7e2.jpg",
+    "gallery": [
+      "https://domocentr.pro/assets/cache/images/assets/galleries/570/1-x-d34.webp",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/570/1-500x375-7e2.jpg",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/570/1-500x375-6d1.webp",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/570/generated-image-august-18-2026-10_28pm-x-d34.webp"
+    ],
+    "floorPlans": [
+      "https://domocentr.pro/assets/cache/images/assets/galleries/570/generated-image-august-18-2026-10_36pm-500x375-7e2.jpg",
+      "https://domocentr.pro/assets/cache/images/video/sergejfedotovsip-eskiz_page-0004-x-d34.webp",
+      "https://domocentr.pro/assets/cache/images/video/sergejfedotovsip-eskiz_page-0004-500x375-5ca.webp"
+    ],
+    "isPublished": false,
+    "createdAt": "2026-12-12T09:50:36+00:00"
+  },
+  {
+    "id": 39,
+    "slug": "ob-98",
+    "title": "OB-98",
+    "technology": null,
+    "area": null,
+    "floors": 1,
+    "price": 3300000,
+    "shortDescription": "Указана ориентировочная стоимость строительства.",
+    "description": "Указана ориентировочная стоимость строительства.\n\nТочный расчет выполняется индивидуально с учетом выбранной комплектации и особенностей участка.",
+    "coverImage": "https://domocentr.pro/assets/cache/images/assets/galleries/539/img8-500x375-7e2.jpg",
+    "gallery": [
+      "https://domocentr.pro/assets/cache/images/assets/galleries/539/img11-x-d34.webp",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/539/img11-500x375-7e2.jpg",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/539/img11-500x375-6d1.webp",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/539/img12-x-d34.webp"
+    ],
+    "floorPlans": [
+      "https://domocentr.pro/assets/cache/images/assets/galleries/539/img8-500x375-7e2.jpg",
+      "https://domocentr.pro/assets/cache/images/proekty/barn75-eskiz_page-0003-x-d34.webp",
+      "https://domocentr.pro/assets/cache/images/proekty/barn75-eskiz_page-0003-500x375-5ca.webp"
+    ],
+    "isPublished": false,
+    "createdAt": "2026-12-12T09:50:39+00:00"
+  },
+  {
+    "id": 40,
+    "slug": "o-294",
+    "title": "OK-294",
+    "technology": null,
+    "area": null,
+    "floors": 1,
+    "price": 8800000,
+    "shortDescription": "Указана ориентировочная стоимость строительства.",
+    "description": "Указана ориентировочная стоимость строительства.\n\nТочный расчет выполняется индивидуально с учетом выбранной комплектации и особенностей участка.",
+    "coverImage": "https://domocentr.pro/assets/cache/images/assets/galleries/574/generated-image-august-23-2026-10_12am-500x375-7e2.jpg",
+    "gallery": [
+      "https://domocentr.pro/assets/cache/images/assets/galleries/574/generated-image-august-23-2026-10_09am-x-d34.webp",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/574/generated-image-august-23-2026-10_09am-500x375-7e2.jpg",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/574/generated-image-august-23-2026-10_09am-500x375-6d1.webp",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/574/generated-image-august-23-2026-10_12am-x-d34.webp"
+    ],
+    "floorPlans": [
+      "https://domocentr.pro/assets/cache/images/assets/galleries/574/generated-image-august-23-2026-10_15am-500x375-7e2.jpg",
+      "https://domocentr.pro/assets/cache/images/video/mergichyovkakirpich-eskiz_page-0003-x-d34.webp",
+      "https://domocentr.pro/assets/cache/images/video/mergichyovkakirpich-eskiz_page-0003-500x375-5ca.webp"
+    ],
+    "isPublished": false,
+    "createdAt": "2026-12-12T09:50:42+00:00"
+  },
+  {
+    "id": 41,
+    "slug": "ob-110",
+    "title": "OB-110",
+    "technology": null,
+    "area": null,
+    "floors": 1,
+    "price": 3800000,
+    "shortDescription": "Указана ориентировочная стоимость строительства.",
+    "description": "Указана ориентировочная стоимость строительства.\n\nТочный расчет выполняется индивидуально с учетом выбранной комплектации и особенностей участка.",
+    "coverImage": "https://domocentr.pro/assets/cache/images/assets/galleries/534/img7-500x375-7e2.jpg",
+    "gallery": [
+      "https://domocentr.pro/assets/cache/images/assets/galleries/534/img11-x-d34.webp",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/534/img11-500x375-7e2.jpg",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/534/img11-500x375-6d1.webp",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/534/img12-x-d34.webp"
+    ],
+    "floorPlans": [
+      "https://domocentr.pro/assets/cache/images/assets/galleries/534/img7-500x375-7e2.jpg",
+      "https://domocentr.pro/assets/cache/images/proekty/balakovobarn-eskiz_pages-to-jpg-0003-x-d34.webp",
+      "https://domocentr.pro/assets/cache/images/proekty/balakovobarn-eskiz_pages-to-jpg-0003-500x375-5ca.webp"
+    ],
+    "isPublished": false,
+    "createdAt": "2026-12-12T09:50:44+00:00"
+  },
+  {
+    "id": 42,
+    "slug": "os-110",
+    "title": "OS-110",
+    "technology": "sip",
+    "area": null,
+    "floors": 1,
+    "price": 4500000,
+    "shortDescription": "Указана ориентировочная стоимость строительства.",
+    "description": "Указана ориентировочная стоимость строительства.\n\nТочный расчет выполняется индивидуально с учетом выбранной комплектации и особенностей участка.",
+    "coverImage": "https://domocentr.pro/assets/cache/images/assets/galleries/504/img8-500x375-7e2.jpg",
+    "gallery": [
+      "https://domocentr.pro/assets/cache/images/assets/galleries/504/img7-x-d34.webp",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/504/img7-500x375-7e2.jpg",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/504/img7-500x375-6d1.webp",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/504/img8-x-d34.webp"
+    ],
+    "floorPlans": [
+      "https://domocentr.pro/assets/cache/images/assets/galleries/504/img12-500x375-7e2.jpg",
+      "https://domocentr.pro/assets/cache/images/proekty/tatyanapodsosenki/tatyanapodsosenki-eskiz_page-0005-x-d34.webp",
+      "https://domocentr.pro/assets/cache/images/proekty/tatyanapodsosenki/tatyanapodsosenki-eskiz_page-0005-500x375-5ca.webp"
+    ],
+    "isPublished": false,
+    "createdAt": "2026-12-12T09:50:48+00:00"
+  },
+  {
+    "id": 43,
+    "slug": "d-168",
+    "title": "D-168",
+    "technology": "sip",
+    "area": null,
+    "floors": null,
+    "price": 5600000,
+    "shortDescription": "Указана ориентировочная стоимость строительства.",
+    "description": "Указана ориентировочная стоимость строительства.\n\nТочный расчет выполняется индивидуально с учетом выбранной комплектации и особенностей участка.",
+    "coverImage": "https://domocentr.pro/assets/cache/images/assets/galleries/503/use_the_uploaded_202601211107-500x375-bfc.jpeg",
+    "gallery": [
+      "https://domocentr.pro/assets/cache/images/assets/galleries/503/use_the_uploaded_202601191537-x-d34.webp",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/503/use_the_uploaded_202601191537-500x375-bfc.jpeg",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/503/use_the_uploaded_202601191537-500x375-6d1.webp",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/503/use_the_uploaded_202601191539-x-d34.webp"
+    ],
+    "floorPlans": [
+      "https://domocentr.pro/assets/cache/images/assets/galleries/503/use_the_uploaded_202601211107-500x375-bfc.jpeg",
+      "https://domocentr.pro/assets/cache/images/proekty/9-dachnaya/nikolaj9dachnaya-eskiz_page-0010-x-d34.webp",
+      "https://domocentr.pro/assets/cache/images/proekty/9-dachnaya/nikolaj9dachnaya-eskiz_page-0010-500x375-5ca.webp",
+      "https://domocentr.pro/assets/cache/images/proekty/9-dachnaya/nikolaj9dachnaya-eskiz_page-0011-x-d34.webp",
+      "https://domocentr.pro/assets/cache/images/proekty/9-dachnaya/nikolaj9dachnaya-eskiz_page-0011-500x375-5ca.webp"
+    ],
+    "isPublished": false,
+    "createdAt": "2026-12-12T09:50:50+00:00"
+  },
+  {
+    "id": 44,
+    "slug": "o-76",
+    "title": "OB-76",
+    "technology": null,
+    "area": null,
+    "floors": 1,
+    "price": 2900000,
+    "shortDescription": "Указана ориентировочная стоимость строительства.",
+    "description": "Указана ориентировочная стоимость строительства.\n\nТочный расчет выполняется индивидуально с учетом выбранной комплектации и особенностей участка.",
+    "coverImage": "https://domocentr.pro/assets/cache/images/assets/galleries/487/use_the_uploaded_202602182157-500x375-bfc.jpeg",
+    "gallery": [
+      "https://domocentr.pro/assets/cache/images/assets/galleries/487/use_the_uploaded_202602182152-x-d34.webp",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/487/use_the_uploaded_202602182152-500x375-bfc.jpeg",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/487/use_the_uploaded_202602182152-500x375-6d1.webp",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/487/use_the_uploaded_202602182153-x-d34.webp"
+    ],
+    "floorPlans": [
+      "https://domocentr.pro/assets/cache/images/assets/galleries/487/use_the_uploaded_202602182157-500x375-bfc.jpeg",
+      "https://domocentr.pro/assets/cache/images/proekty/barnideya/barnideya-plan_page-0005-x-d34.webp",
+      "https://domocentr.pro/assets/cache/images/proekty/barnideya/barnideya-plan_page-0005-500x375-5ca.webp"
+    ],
+    "isPublished": false,
+    "createdAt": "2026-12-12T09:50:54+00:00"
+  },
+  {
+    "id": 45,
+    "slug": "d-115",
+    "title": "D-115",
+    "technology": "sip",
+    "area": null,
+    "floors": null,
+    "price": 5300000,
+    "shortDescription": "Указана ориентировочная стоимость строительства.",
+    "description": "Указана ориентировочная стоимость строительства.\n\nТочный расчет выполняется индивидуально с учетом выбранной комплектации и особенностей участка.",
+    "coverImage": "https://domocentr.pro/assets/cache/images/assets/galleries/490/use_the_uploaded_202602190908-500x375-bfc.jpeg",
+    "gallery": [
+      "https://domocentr.pro/assets/cache/images/assets/galleries/490/use_the_uploaded_202602182223-x-d34.webp",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/490/use_the_uploaded_202602182223-500x375-bfc.jpeg",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/490/use_the_uploaded_202602182223-500x375-6d1.webp",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/490/use_the_uploaded_202602190906-x-d34.webp"
+    ],
+    "floorPlans": [
+      "https://domocentr.pro/assets/cache/images/assets/galleries/490/use_the_uploaded_202602190908-500x375-bfc.jpeg",
+      "https://domocentr.pro/assets/cache/images/proekty/vorrbevkavygodnyj/vorobyovkavygodnyj-plan-izobrazheniya-4-x-d34.webp",
+      "https://domocentr.pro/assets/cache/images/proekty/vorrbevkavygodnyj/vorobyovkavygodnyj-plan-izobrazheniya-4-500x375-5ca.webp",
+      "https://domocentr.pro/assets/cache/images/proekty/vorrbevkavygodnyj/vorobyovkavygodnyj-plan-izobrazheniya-5-x-d34.webp",
+      "https://domocentr.pro/assets/cache/images/proekty/vorrbevkavygodnyj/vorobyovkavygodnyj-plan-izobrazheniya-5-500x375-5ca.webp"
+    ],
+    "isPublished": false,
+    "createdAt": "2026-12-12T09:50:56+00:00"
+  },
+  {
+    "id": 46,
+    "slug": "os-166",
+    "title": "OS-166",
+    "technology": "sip",
+    "area": null,
+    "floors": 1,
+    "price": 5200000,
+    "shortDescription": "Указана ориентировочная стоимость строительства.",
+    "description": "Указана ориентировочная стоимость строительства.\n\nТочный расчет выполняется индивидуально с учетом выбранной комплектации и особенностей участка.",
+    "coverImage": "https://domocentr.pro/assets/cache/images/assets/galleries/553/generated-image-july-10-2026-4_56am-500x375-7e2.jpg",
+    "gallery": [
+      "https://domocentr.pro/assets/cache/images/assets/galleries/553/generated-image-july-10-2026-4_42am-x-d34.webp",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/553/generated-image-july-10-2026-4_42am-500x375-7e2.jpg",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/553/generated-image-july-10-2026-4_42am-500x375-6d1.webp",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/553/generated-image-july-10-2026-4_56am-x-d34.webp"
+    ],
+    "floorPlans": [
+      "https://domocentr.pro/assets/cache/images/assets/galleries/553/generated-image-july-10-2026-5_00am-500x375-7e2.jpg",
+      "https://domocentr.pro/assets/cache/images/femeli-eskiz_page-0003-x-d34.webp",
+      "https://domocentr.pro/assets/cache/images/femeli-eskiz_page-0003-500x375-5ca.webp"
+    ],
+    "isPublished": false,
+    "createdAt": "2026-12-12T09:51:01+00:00"
+  },
+  {
+    "id": 47,
+    "slug": "ds-38",
+    "title": "DS-38",
+    "technology": "sip",
+    "area": null,
+    "floors": null,
+    "price": 3500000,
+    "shortDescription": "Указана ориентировочная стоимость строительства.",
+    "description": "Указана ориентировочная стоимость строительства.\n\nТочный расчет выполняется индивидуально с учетом выбранной комплектации и особенностей участка.",
+    "coverImage": "https://domocentr.pro/assets/cache/images/assets/galleries/545/generated-image-july-06-2026-8_58am-500x375-7e2.jpg",
+    "gallery": [
+      "https://domocentr.pro/assets/cache/images/assets/galleries/545/generated-image-july-06-2026-8_55am-x-d34.webp",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/545/generated-image-july-06-2026-8_55am-500x375-7e2.jpg",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/545/generated-image-july-06-2026-8_55am-500x375-6d1.webp",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/545/generated-image-july-06-2026-8_59am-x-d34.webp"
+    ],
+    "floorPlans": [
+      "https://domocentr.pro/assets/cache/images/assets/galleries/545/generated-image-july-06-2026-8_58am-500x375-7e2.jpg",
+      "https://domocentr.pro/assets/cache/images/proekty/shervud-eskiz_page-0003-x-d34.webp",
+      "https://domocentr.pro/assets/cache/images/proekty/shervud-eskiz_page-0003-500x375-5ca.webp",
+      "https://domocentr.pro/assets/cache/images/proekty/shervud-eskiz_page-0004-x-d34.webp",
+      "https://domocentr.pro/assets/cache/images/proekty/shervud-eskiz_page-0004-500x375-5ca.webp"
+    ],
+    "isPublished": false,
+    "createdAt": "2026-12-12T09:51:04+00:00"
+  },
+  {
+    "id": 48,
+    "slug": "ds-92",
+    "title": "DS-92",
+    "technology": "sip",
+    "area": null,
+    "floors": null,
+    "price": 5000000,
+    "shortDescription": "Указана ориентировочная стоимость строительства.",
+    "description": "Указана ориентировочная стоимость строительства.\n\nТочный расчет выполняется индивидуально с учетом выбранной комплектации и особенностей участка.",
+    "coverImage": "https://domocentr.pro/assets/cache/images/assets/galleries/540/img7-500x375-7e2.jpg",
+    "gallery": [
+      "https://domocentr.pro/assets/cache/images/assets/galleries/540/img8-x-d34.webp",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/540/img8-500x375-7e2.jpg",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/540/img8-500x375-6d1.webp",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/540/img11-x-d34.webp"
+    ],
+    "floorPlans": [
+      "https://domocentr.pro/assets/cache/images/assets/galleries/540/img7-500x375-7e2.jpg",
+      "https://domocentr.pro/assets/cache/images/proekty/guryanov-eskiz_page-0003-x-d34.webp",
+      "https://domocentr.pro/assets/cache/images/proekty/guryanov-eskiz_page-0003-500x375-5ca.webp",
+      "https://domocentr.pro/assets/cache/images/proekty/guryanov-eskiz_page-0004-x-d34.webp",
+      "https://domocentr.pro/assets/cache/images/proekty/guryanov-eskiz_page-0004-500x375-5ca.webp"
+    ],
+    "isPublished": false,
+    "createdAt": "2026-12-12T09:51:08+00:00"
+  },
+  {
+    "id": 49,
+    "slug": "os-127",
+    "title": "OS-127",
+    "technology": "sip",
+    "area": null,
+    "floors": 1,
+    "price": 3400000,
+    "shortDescription": "Указана ориентировочная стоимость строительства.",
+    "description": "Указана ориентировочная стоимость строительства.\n\nТочный расчет выполняется индивидуально с учетом выбранной комплектации и особенностей участка.",
+    "coverImage": "https://domocentr.pro/assets/cache/images/assets/galleries/541/generated-image-july-02-2026-7_57am-500x375-7e2.jpg",
+    "gallery": [
+      "https://domocentr.pro/assets/cache/images/assets/galleries/541/generated-image-july-02-2026-5_19am-x-d34.webp",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/541/generated-image-july-02-2026-5_19am-500x375-7e2.jpg",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/541/generated-image-july-02-2026-5_19am-500x375-6d1.webp",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/541/generated-image-july-02-2026-7_59am-x-d34.webp"
+    ],
+    "floorPlans": [
+      "https://domocentr.pro/assets/cache/images/assets/galleries/541/generated-image-july-02-2026-7_57am-500x375-7e2.jpg",
+      "https://domocentr.pro/assets/cache/images/proekty/lajtvud-eskiz_page-0003-x-d34.webp",
+      "https://domocentr.pro/assets/cache/images/proekty/lajtvud-eskiz_page-0003-500x375-5ca.webp"
+    ],
+    "isPublished": false,
+    "createdAt": "2026-12-12T09:51:10+00:00"
+  },
+  {
+    "id": 50,
+    "slug": "os-91",
+    "title": "OS-91",
+    "technology": "sip",
+    "area": null,
+    "floors": 1,
+    "price": 3000000,
+    "shortDescription": "Указана ориентировочная стоимость строительства.",
+    "description": "Указана ориентировочная стоимость строительства.\n\nТочный расчет выполняется индивидуально с учетом выбранной комплектации и особенностей участка.",
+    "coverImage": "https://domocentr.pro/assets/cache/images/assets/galleries/537/generated-image-june-23-2026-10_42am-500x375-7e2.jpg",
+    "gallery": [
+      "https://domocentr.pro/assets/cache/images/assets/galleries/537/generated-image-june-18-2026-12_02pm-x-d34.webp",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/537/generated-image-june-18-2026-12_02pm-500x375-7e2.jpg",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/537/generated-image-june-18-2026-12_02pm-500x375-6d1.webp",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/537/generated-image-june-19-2026-5_58am-x-d34.webp"
+    ],
+    "floorPlans": [
+      "https://domocentr.pro/assets/cache/images/assets/galleries/537/generated-image-june-23-2026-10_42am-500x375-7e2.jpg",
+      "https://domocentr.pro/assets/cache/images/proekty/innasipbazarnyjkarabulak-eskiz_page-0004-x-d34.webp",
+      "https://domocentr.pro/assets/cache/images/proekty/innasipbazarnyjkarabulak-eskiz_page-0004-500x375-5ca.webp"
+    ],
+    "isPublished": false,
+    "createdAt": "2026-12-12T09:51:13+00:00"
+  },
+  {
+    "id": 51,
+    "slug": "og-118",
+    "title": "OG-118",
+    "technology": "gazobeton",
+    "area": null,
+    "floors": 1,
+    "price": 5000000,
+    "shortDescription": "Указана ориентировочная стоимость строительства.",
+    "description": "Указана ориентировочная стоимость строительства.\n\nТочный расчет выполняется индивидуально с учетом выбранной комплектации и особенностей участка.",
+    "coverImage": "https://domocentr.pro/assets/cache/images/assets/galleries/536/house_visualization_with_gray_fa_202605060710-500x375-bfc.jpeg",
+    "gallery": [
+      "https://domocentr.pro/assets/cache/images/assets/galleries/536/generated-image-may-07-2026-2_04am-x-d34.webp",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/536/generated-image-may-07-2026-2_04am-500x375-116.png",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/536/generated-image-may-07-2026-2_04am-500x375-6d1.webp",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/536/generated-image-may-07-2026-12_05am-x-d34.webp"
+    ],
+    "floorPlans": [
+      "https://domocentr.pro/assets/cache/images/assets/galleries/536/house_visualization_with_gray_fa_202605060710-500x375-bfc.jpeg",
+      "https://domocentr.pro/assets/cache/images/proekty/vladimirgbbhvalynsk-eskiz_page-0003-x-d34.webp",
+      "https://domocentr.pro/assets/cache/images/proekty/vladimirgbbhvalynsk-eskiz_page-0003-500x375-5ca.webp"
+    ],
+    "isPublished": false,
+    "createdAt": "2026-12-12T09:51:15+00:00"
+  },
+  {
+    "id": 52,
+    "slug": "os-52",
+    "title": "OS-52",
+    "technology": "sip",
+    "area": null,
+    "floors": 1,
+    "price": 2000000,
+    "shortDescription": "Указана ориентировочная стоимость строительства.",
+    "description": "Указана ориентировочная стоимость строительства.\n\nТочный расчет выполняется индивидуально с учетом выбранной комплектации и особенностей участка.",
+    "coverImage": "https://domocentr.pro/assets/cache/images/assets/galleries/535/generated-image-june-30-2026-12_28pm-500x375-7e2.jpg",
+    "gallery": [
+      "https://domocentr.pro/assets/cache/images/assets/galleries/535/generated-image-june-30-2026-12_29pm-x-d34.webp",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/535/generated-image-june-30-2026-12_29pm-500x375-7e2.jpg",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/535/generated-image-june-30-2026-12_29pm-500x375-6d1.webp",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/535/generated-image-june-30-2026-12_33pm-x-d34.webp"
+    ],
+    "floorPlans": [
+      "https://domocentr.pro/assets/cache/images/assets/galleries/535/generated-image-june-30-2026-12_28pm-500x375-7e2.jpg",
+      "https://domocentr.pro/assets/cache/images/proekty/lider-eskiz_page-0003-x-d34.webp",
+      "https://domocentr.pro/assets/cache/images/proekty/lider-eskiz_page-0003-500x375-5ca.webp"
+    ],
+    "isPublished": false,
+    "createdAt": "2026-12-12T09:51:19+00:00"
+  },
+  {
+    "id": 53,
+    "slug": "os-102",
+    "title": "OS-102",
+    "technology": "sip",
+    "area": null,
+    "floors": 1,
+    "price": 5700000,
+    "shortDescription": "Указана ориентировочная стоимость строительства.",
+    "description": "Указана ориентировочная стоимость строительства.\n\nТочный расчет выполняется индивидуально с учетом выбранной комплектации и особенностей участка.",
+    "coverImage": "https://domocentr.pro/assets/cache/images/assets/galleries/491/use_the_uploaded_202602190915-500x375-bfc.jpeg",
+    "gallery": [
+      "https://domocentr.pro/assets/cache/images/assets/galleries/491/image_202602190921-x-d34.webp",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/491/image_202602190921-500x375-bfc.jpeg",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/491/image_202602190921-500x375-6d1.webp",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/491/image_202602190925-x-d34.webp"
+    ],
+    "floorPlans": [
+      "https://domocentr.pro/assets/cache/images/assets/galleries/491/use_the_uploaded_202602190915-500x375-bfc.jpeg",
+      "https://domocentr.pro/assets/cache/images/proekty/vyazovkasgarazhom/vyazovka-s-garazhyom-plan-izobrazheniya-0-x-d34.webp",
+      "https://domocentr.pro/assets/cache/images/proekty/vyazovkasgarazhom/vyazovka-s-garazhyom-plan-izobrazheniya-0-500x375-5ca.webp"
+    ],
+    "isPublished": false,
+    "createdAt": "2026-12-12T09:51:21+00:00"
+  },
+  {
+    "id": 54,
+    "slug": "absolyut",
+    "title": "Абсолют",
+    "technology": "sip",
+    "area": null,
+    "floors": null,
+    "price": 5400000,
+    "shortDescription": "Указана ориентировочная стоимость строительства.",
+    "description": "Указана ориентировочная стоимость строительства.\n\nТочный расчет выполняется индивидуально с учетом выбранной комплектации и особенностей участка.",
+    "coverImage": "https://domocentr.pro/assets/cache/images/assets/galleries/223/generated-image-april-02-2026-8_04am-500x375-116.png",
+    "gallery": [
+      "https://domocentr.pro/assets/cache/images/assets/galleries/223/generated-image-april-02-2026-5_05pm-x-d34.webp",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/223/generated-image-april-02-2026-5_05pm-500x375-116.png",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/223/generated-image-april-02-2026-5_05pm-500x375-6d1.webp",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/223/generated-image-april-02-2026-8_09am-x-d34.webp"
+    ],
+    "floorPlans": [
+      "https://domocentr.pro/assets/cache/images/assets/galleries/223/generated-image-april-02-2026-8_04am-500x375-116.png",
+      "https://domocentr.pro/assets/cache/images/proekty/polivanovkaabsolyut-eskiz_page-0003-x-d34.webp",
+      "https://domocentr.pro/assets/cache/images/proekty/polivanovkaabsolyut-eskiz_page-0003-500x375-5ca.webp",
+      "https://domocentr.pro/assets/cache/images/proekty/polivanovkaabsolyut-eskiz_page-0004-x-d34.webp",
+      "https://domocentr.pro/assets/cache/images/proekty/polivanovkaabsolyut-eskiz_page-0004-500x375-5ca.webp",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/73/proekt_i_74-_plan_1_etazha-500x375-7e2.jpg"
+    ],
+    "isPublished": false,
+    "createdAt": "2026-12-12T09:51:23+00:00"
+  },
+  {
+    "id": 55,
+    "slug": "os-147",
+    "title": "OS-147",
+    "technology": "sip",
+    "area": null,
+    "floors": 1,
+    "price": 4800000,
+    "shortDescription": "Указана ориентировочная стоимость строительства.",
+    "description": "Указана ориентировочная стоимость строительства.\n\nТочный расчет выполняется индивидуально с учетом выбранной комплектации и особенностей участка.",
+    "coverImage": "https://domocentr.pro/assets/cache/images/assets/galleries/533/img12-500x375-7e2.jpg",
+    "gallery": [
+      "https://domocentr.pro/assets/cache/images/assets/galleries/533/img7-x-d34.webp",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/533/img7-500x375-7e2.jpg",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/533/img7-500x375-6d1.webp",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/533/img8-x-d34.webp"
+    ],
+    "floorPlans": [
+      "https://domocentr.pro/assets/cache/images/assets/galleries/533/img12-500x375-7e2.jpg",
+      "https://domocentr.pro/assets/cache/images/proekty/turbaza-volga-eskiz_page-0003-x-d34.webp",
+      "https://domocentr.pro/assets/cache/images/proekty/turbaza-volga-eskiz_page-0003-500x375-5ca.webp"
+    ],
+    "isPublished": false,
+    "createdAt": "2026-12-12T09:51:25+00:00"
+  },
+  {
+    "id": 56,
+    "slug": "o-90",
+    "title": "O-90",
+    "technology": "sip",
+    "area": null,
+    "floors": 1,
+    "price": 4000000,
+    "shortDescription": "Указана ориентировочная стоимость строительства.",
+    "description": "Указана ориентировочная стоимость строительства.\n\nТочный расчет выполняется индивидуально с учетом выбранной комплектации и особенностей участка.",
+    "coverImage": "https://domocentr.pro/assets/cache/images/assets/galleries/492/use_the_uploaded_202602190934-500x375-bfc.jpeg",
+    "gallery": [
+      "https://domocentr.pro/assets/cache/images/assets/galleries/492/use_the_uploaded_202602190932-x-d34.webp",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/492/use_the_uploaded_202602190932-500x375-bfc.jpeg",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/492/use_the_uploaded_202602190932-500x375-6d1.webp",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/492/use_the_uploaded_202602190933-x-d34.webp"
+    ],
+    "floorPlans": [
+      "https://domocentr.pro/assets/cache/images/assets/galleries/492/use_the_uploaded_202602190936-500x375-bfc.jpeg",
+      "https://domocentr.pro/assets/cache/images/proekty/ekaterinavorbevka/ekaterina-vorobyovka-plan-izobrazheniya-0-x-d34.webp",
+      "https://domocentr.pro/assets/cache/images/proekty/ekaterinavorbevka/ekaterina-vorobyovka-plan-izobrazheniya-0-500x375-5ca.webp"
+    ],
+    "isPublished": false,
+    "createdAt": "2026-12-12T09:51:27+00:00"
+  },
+  {
+    "id": 57,
+    "slug": "o-57",
+    "title": "O-57",
+    "technology": "sip",
+    "area": null,
+    "floors": 1,
+    "price": 3400000,
+    "shortDescription": "Указана ориентировочная стоимость строительства.",
+    "description": "Указана ориентировочная стоимость строительства.\n\nТочный расчет выполняется индивидуально с учетом выбранной комплектации и особенностей участка.",
+    "coverImage": "https://domocentr.pro/assets/cache/images/assets/galleries/494/use_the_uploaded_202602171136-500x375-bfc.jpeg",
+    "gallery": [
+      "https://domocentr.pro/assets/cache/images/assets/galleries/494/image_202602171138-x-d34.webp",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/494/image_202602171138-500x375-bfc.jpeg",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/494/image_202602171138-500x375-6d1.webp",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/494/use_the_uploaded_202602171135-x-d34.webp"
+    ],
+    "floorPlans": [
+      "https://domocentr.pro/assets/cache/images/assets/galleries/494/use_the_uploaded_202602171138-500x375-bfc.jpeg",
+      "https://domocentr.pro/assets/cache/images/proekty/maksimgeneralskoe/maksimgeneralskoe-plan_page-0005-x-d34.webp",
+      "https://domocentr.pro/assets/cache/images/proekty/maksimgeneralskoe/maksimgeneralskoe-plan_page-0005-500x375-5ca.webp"
+    ],
+    "isPublished": false,
+    "createdAt": "2026-12-12T09:51:29+00:00"
+  },
+  {
+    "id": 58,
+    "slug": "os-88",
+    "title": "OS-88",
+    "technology": "sip",
+    "area": null,
+    "floors": 1,
+    "price": 4600000,
+    "shortDescription": "Указана ориентировочная стоимость строительства.",
+    "description": "Указана ориентировочная стоимость строительства.\n\nТочный расчет выполняется индивидуально с учетом выбранной комплектации и особенностей участка.",
+    "coverImage": "https://domocentr.pro/assets/cache/images/assets/galleries/495/use_the_uploaded_202602180932-500x375-bfc.jpeg",
+    "gallery": [
+      "https://domocentr.pro/assets/cache/images/assets/galleries/495/image_202602171149-x-d34.webp",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/495/image_202602171149-500x375-bfc.jpeg",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/495/image_202602171149-500x375-6d1.webp",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/495/use_the_uploaded_202602171144-x-d34.webp"
+    ],
+    "floorPlans": [
+      "https://domocentr.pro/assets/cache/images/assets/galleries/495/use_the_uploaded_202602180932-500x375-bfc.jpeg",
+      "https://domocentr.pro/assets/cache/images/proekty/pokrovskijsad/pokrovskijsad-plan_page-0005-x-d34.webp",
+      "https://domocentr.pro/assets/cache/images/proekty/pokrovskijsad/pokrovskijsad-plan_page-0005-500x375-5ca.webp"
+    ],
+    "isPublished": false,
+    "createdAt": "2026-12-12T09:51:30+00:00"
+  },
+  {
+    "id": 59,
+    "slug": "d-160",
+    "title": "D-160",
+    "technology": null,
+    "area": null,
+    "floors": null,
+    "price": null,
+    "shortDescription": "",
+    "description": "",
+    "coverImage": "https://domocentr.pro/assets/cache/images/assets/galleries/506/copy_6e8c3293-4887-4cd7-9171-1808939150af-500x375-bfc.jpeg",
+    "gallery": [
+      "https://domocentr.pro/assets/cache/images/assets/galleries/506/copy_6e8c3293-4887-4cd7-9171-1808939150af-x-d34.webp",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/506/copy_6e8c3293-4887-4cd7-9171-1808939150af-500x375-bfc.jpeg",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/506/copy_6e8c3293-4887-4cd7-9171-1808939150af-500x375-6d1.webp",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/506/copy_a463d7ea-cfea-46e0-b23b-6c9c477a4413-x-d34.webp"
+    ],
+    "floorPlans": [
+      "https://domocentr.pro/assets/cache/images/assets/galleries/506/app-500x375-bfc.jpeg",
+      "https://domocentr.pro/assets/cache/images/copy_b251adf3-e259-4196-8ea3-c6c22160e3f5-x-d34.webp",
+      "https://domocentr.pro/assets/cache/images/copy_b251adf3-e259-4196-8ea3-c6c22160e3f5-500x375-5ca.webp",
+      "https://domocentr.pro/assets/cache/images/copy_b2ecfc5a-c314-4c3e-a6ec-973e05b743c2-x-d34.webp",
+      "https://domocentr.pro/assets/cache/images/copy_b2ecfc5a-c314-4c3e-a6ec-973e05b743c2-500x375-5ca.webp"
+    ],
+    "isPublished": false,
+    "createdAt": "2026-12-12T09:51:36+00:00"
+  },
+  {
+    "id": 60,
+    "slug": "o1-128",
+    "title": "О1-128",
+    "technology": null,
+    "area": null,
+    "floors": null,
+    "price": null,
+    "shortDescription": "",
+    "description": "",
+    "coverImage": "https://domocentr.pro/assets/cache/images/assets/galleries/463/photo_5357488282172254896_y-500x375-7e2.jpg",
+    "gallery": [
+      "https://domocentr.pro/assets/cache/images/assets/galleries/463/photo_5357488282172254895_y-x-d34.webp",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/463/photo_5357488282172254895_y-500x375-7e2.jpg",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/463/photo_5357488282172254895_y-500x375-6d1.webp",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/463/photo_5357488282172254896_y-x-d34.webp"
+    ],
+    "floorPlans": [
+      "https://domocentr.pro/assets/cache/images/assets/galleries/463/photo_5357488282172254897_y-500x375-7e2.jpg",
+      "https://domocentr.pro/assets/cache/images/planirovka/o1-128/photo_5357488282172254898_y-x-d34.webp",
+      "https://domocentr.pro/assets/cache/images/planirovka/o1-128/photo_5357488282172254898_y-500x375-5ca.webp"
+    ],
+    "isPublished": false,
+    "createdAt": "2026-12-12T09:51:38+00:00"
+  },
+  {
+    "id": 61,
+    "slug": "d2-150",
+    "title": "Д2-150",
+    "technology": null,
+    "area": null,
+    "floors": null,
+    "price": null,
+    "shortDescription": "",
+    "description": "",
+    "coverImage": "https://domocentr.pro/assets/cache/images/assets/galleries/470/photo_5377687062393777291_y-500x375-7e2.jpg",
+    "gallery": [
+      "https://domocentr.pro/assets/cache/images/assets/galleries/470/photo_5377687062393777290_y-x-d34.webp",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/470/photo_5377687062393777290_y-500x375-7e2.jpg",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/470/photo_5377687062393777290_y-500x375-6d1.webp",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/470/photo_5377687062393777292_y-x-d34.webp"
+    ],
+    "floorPlans": [
+      "https://domocentr.pro/assets/cache/images/assets/galleries/470/photo_5377687062393777291_y-500x375-7e2.jpg",
+      "https://domocentr.pro/assets/cache/images/planirovka/01-60/d2-150/photo_5377434269208670715_y-x-d34.webp",
+      "https://domocentr.pro/assets/cache/images/planirovka/01-60/d2-150/photo_5377434269208670715_y-500x375-5ca.webp",
+      "https://domocentr.pro/assets/cache/images/planirovka/01-60/d2-150/photo_5377687062393777293_y-x-d34.webp",
+      "https://domocentr.pro/assets/cache/images/planirovka/01-60/d2-150/photo_5377687062393777293_y-500x375-5ca.webp"
+    ],
+    "isPublished": false,
+    "createdAt": "2026-12-12T09:51:40+00:00"
+  },
+  {
+    "id": 62,
+    "slug": "d2-200",
+    "title": "Д2-200",
+    "technology": null,
+    "area": null,
+    "floors": null,
+    "price": null,
+    "shortDescription": "",
+    "description": "",
+    "coverImage": "https://domocentr.pro/assets/cache/images/assets/galleries/451/photo_5397632911991238896_y-1-500x375-7e2.jpg",
+    "gallery": [
+      "https://domocentr.pro/assets/cache/images/assets/galleries/451/photo_5397632911991238897_y-1-1-x-d34.webp",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/451/photo_5397632911991238897_y-1-1-500x375-7e2.jpg",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/451/photo_5397632911991238897_y-1-1-500x375-6d1.webp",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/451/photo_5397632911991238898_y-1-1-x-d34.webp"
+    ],
+    "floorPlans": [
+      "https://domocentr.pro/assets/cache/images/assets/galleries/451/photo_5397632911991238896_y-1-500x375-7e2.jpg",
+      "https://domocentr.pro/assets/cache/images/planirovka/d2-200/photo_5397632911991238899_y-1-x-d34.webp",
+      "https://domocentr.pro/assets/cache/images/planirovka/d2-200/photo_5397632911991238899_y-1-500x375-5ca.webp",
+      "https://domocentr.pro/assets/cache/images/planirovka/d2-200/photo_5397632911991238900_y-1-x-d34.webp",
+      "https://domocentr.pro/assets/cache/images/planirovka/d2-200/photo_5397632911991238900_y-1-500x375-5ca.webp"
+    ],
+    "isPublished": false,
+    "createdAt": "2026-12-12T09:51:42+00:00"
+  },
+  {
+    "id": 63,
+    "slug": "d2-147",
+    "title": "Д2-147",
+    "technology": null,
+    "area": null,
+    "floors": null,
+    "price": null,
+    "shortDescription": "",
+    "description": "",
+    "coverImage": "https://domocentr.pro/assets/cache/images/assets/galleries/471/photo_5336975711640088822_y-500x375-7e2.jpg",
+    "gallery": [
+      "https://domocentr.pro/assets/cache/images/assets/galleries/471/photo_5336975711640088823_y-x-d34.webp",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/471/photo_5336975711640088823_y-500x375-7e2.jpg",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/471/photo_5336975711640088823_y-500x375-6d1.webp",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/471/photo_5336975711640088821_y-x-d34.webp"
+    ],
+    "floorPlans": [
+      "https://domocentr.pro/assets/cache/images/assets/galleries/471/photo_5336975711640088822_y-500x375-7e2.jpg",
+      "https://domocentr.pro/assets/cache/images/planirovka/o1-160/d2-147/photo_5336975711640088824_y-x-d34.webp",
+      "https://domocentr.pro/assets/cache/images/planirovka/o1-160/d2-147/photo_5336975711640088824_y-500x375-5ca.webp",
+      "https://domocentr.pro/assets/cache/images/planirovka/o1-160/d2-147/photo_5336975711640088825_y-x-d34.webp",
+      "https://domocentr.pro/assets/cache/images/planirovka/o1-160/d2-147/photo_5336975711640088825_y-500x375-5ca.webp"
+    ],
+    "isPublished": false,
+    "createdAt": "2026-12-12T09:51:44+00:00"
+  },
+  {
+    "id": 64,
+    "slug": "o1-120",
+    "title": "О1-120",
+    "technology": null,
+    "area": null,
+    "floors": null,
+    "price": null,
+    "shortDescription": "",
+    "description": "",
+    "coverImage": "https://domocentr.pro/assets/cache/images/assets/galleries/459/photo_5379997299532490732_y-500x375-7e2.jpg",
+    "gallery": [
+      "https://domocentr.pro/assets/cache/images/assets/galleries/459/photo_5379997299532490732_y-x-d34.webp",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/459/photo_5379997299532490732_y-500x375-7e2.jpg",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/459/photo_5379997299532490732_y-500x375-6d1.webp",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/459/photo_5379997299532490733_y-x-d34.webp"
+    ],
+    "floorPlans": [
+      "https://domocentr.pro/assets/cache/images/assets/galleries/459/photo_5379997299532490733_y-500x375-7e2.jpg",
+      "https://domocentr.pro/assets/cache/images/planirovka/o1-120/photo_5379997299532490734_x-x-d34.webp",
+      "https://domocentr.pro/assets/cache/images/planirovka/o1-120/photo_5379997299532490734_x-500x375-5ca.webp"
+    ],
+    "isPublished": false,
+    "createdAt": "2026-12-12T09:51:46+00:00"
+  },
+  {
+    "id": 65,
+    "slug": "d2-232",
+    "title": "Д2-232",
+    "technology": null,
+    "area": null,
+    "floors": null,
+    "price": null,
+    "shortDescription": "",
+    "description": "",
+    "coverImage": "https://domocentr.pro/assets/cache/images/assets/galleries/466/photo_5332795312596708756_y-500x375-7e2.jpg",
+    "gallery": [
+      "https://domocentr.pro/assets/cache/images/assets/galleries/466/photo_5332795312596708756_y-x-d34.webp",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/466/photo_5332795312596708756_y-500x375-7e2.jpg",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/466/photo_5332795312596708756_y-500x375-6d1.webp",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/466/photo_5332795312596708757_y-x-d34.webp"
+    ],
+    "floorPlans": [
+      "https://domocentr.pro/assets/cache/images/assets/galleries/466/photo_5332795312596708757_y-500x375-7e2.jpg",
+      "https://domocentr.pro/assets/cache/images/planirovka/d2-232/photo_5330245970333660122_y-x-d34.webp",
+      "https://domocentr.pro/assets/cache/images/planirovka/d2-232/photo_5330245970333660122_y-500x375-5ca.webp",
+      "https://domocentr.pro/assets/cache/images/planirovka/d2-232/photo_5332795312596708758_y-x-d34.webp",
+      "https://domocentr.pro/assets/cache/images/planirovka/d2-232/photo_5332795312596708758_y-500x375-5ca.webp"
+    ],
+    "isPublished": false,
+    "createdAt": "2026-12-12T09:51:53+00:00"
+  },
+  {
+    "id": 66,
+    "slug": "o1-150",
+    "title": "О1-150",
+    "technology": null,
+    "area": null,
+    "floors": null,
+    "price": null,
+    "shortDescription": "",
+    "description": "",
+    "coverImage": "https://domocentr.pro/assets/cache/images/assets/galleries/454/photo_5312523221578409853_y-500x375-7e2.jpg",
+    "gallery": [
+      "https://domocentr.pro/assets/cache/images/assets/galleries/454/photo_5312523221578409853_y-x-d34.webp",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/454/photo_5312523221578409853_y-500x375-7e2.jpg",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/454/photo_5312523221578409853_y-500x375-6d1.webp",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/454/photo_5312523221578409854_y-1-x-d34.webp"
+    ],
+    "floorPlans": [
+      "https://domocentr.pro/assets/cache/images/assets/galleries/454/photo_5312523221578409852_y-500x375-7e2.jpg",
+      "https://domocentr.pro/assets/cache/images/planirovka/o1-150/photo_5312523221578409855_y-x-d34.webp",
+      "https://domocentr.pro/assets/cache/images/planirovka/o1-150/photo_5312523221578409855_y-500x375-5ca.webp"
+    ],
+    "isPublished": false,
+    "createdAt": "2026-12-12T09:51:56+00:00"
+  },
+  {
+    "id": 67,
+    "slug": "d2-120",
+    "title": "Д2-120",
+    "technology": null,
+    "area": null,
+    "floors": null,
+    "price": null,
+    "shortDescription": "",
+    "description": "",
+    "coverImage": "https://domocentr.pro/assets/cache/images/assets/galleries/462/photo_5375389564128062734_y-500x375-7e2.jpg",
+    "gallery": [
+      "https://domocentr.pro/assets/cache/images/assets/galleries/462/photo_5375389564128062733_y-x-d34.webp",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/462/photo_5375389564128062733_y-500x375-7e2.jpg",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/462/photo_5375389564128062733_y-500x375-6d1.webp",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/462/photo_5375389564128062735_y-x-d34.webp"
+    ],
+    "floorPlans": [
+      "https://domocentr.pro/assets/cache/images/assets/galleries/462/photo_5375389564128062734_y-500x375-7e2.jpg",
+      "https://domocentr.pro/assets/cache/images/planirovka/d2-120/photo_5375389564128062737_y-1-x-d34.webp",
+      "https://domocentr.pro/assets/cache/images/planirovka/d2-120/photo_5375389564128062737_y-1-500x375-5ca.webp",
+      "https://domocentr.pro/assets/cache/images/planirovka/d2-120/photo_5375389564128062736_y-1-x-d34.webp",
+      "https://domocentr.pro/assets/cache/images/planirovka/d2-120/photo_5375389564128062736_y-1-500x375-5ca.webp"
+    ],
+    "isPublished": false,
+    "createdAt": "2026-12-12T09:52:02+00:00"
+  },
+  {
+    "id": 68,
+    "slug": "o1-1001",
+    "title": "О1-100",
+    "technology": null,
+    "area": null,
+    "floors": null,
+    "price": null,
+    "shortDescription": "",
+    "description": "",
+    "coverImage": "https://domocentr.pro/assets/cache/images/assets/galleries/469/photo_5249471061563666654_y-500x375-7e2.jpg",
+    "gallery": [
+      "https://domocentr.pro/assets/cache/images/assets/galleries/469/photo_5249471061563666655_y-x-d34.webp",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/469/photo_5249471061563666655_y-500x375-7e2.jpg",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/469/photo_5249471061563666655_y-500x375-6d1.webp",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/469/photo_5249471061563666654_y-x-d34.webp"
+    ],
+    "floorPlans": [
+      "https://domocentr.pro/assets/cache/images/assets/galleries/469/photo_5249471061563666654_y-500x375-7e2.jpg",
+      "https://domocentr.pro/assets/cache/images/planirovka/01-60/o1-100/photo_5249471061563666656_y-x-d34.webp",
+      "https://domocentr.pro/assets/cache/images/planirovka/01-60/o1-100/photo_5249471061563666656_y-500x375-5ca.webp"
+    ],
+    "isPublished": false,
+    "createdAt": "2026-12-12T09:52:04+00:00"
+  },
+  {
+    "id": 69,
+    "slug": "d2-203",
+    "title": "Д2-203",
+    "technology": null,
+    "area": null,
+    "floors": null,
+    "price": null,
+    "shortDescription": "",
+    "description": "",
+    "coverImage": "https://domocentr.pro/assets/cache/images/assets/galleries/450/photo_5409100693714891462_y-500x375-7e2.jpg",
+    "gallery": [
+      "https://domocentr.pro/assets/cache/images/assets/galleries/450/photo_5409100693714891461_y-x-d34.webp",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/450/photo_5409100693714891461_y-500x375-7e2.jpg",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/450/photo_5409100693714891461_y-500x375-6d1.webp",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/450/photo_5409100693714891462_y-x-d34.webp"
+    ],
+    "floorPlans": [
+      "https://domocentr.pro/assets/cache/images/assets/galleries/450/photo_5409100693714891464_y-500x375-7e2.jpg",
+      "https://domocentr.pro/assets/cache/images/planirovka/d2-203/photo_5409100693714891465_y-x-d34.webp",
+      "https://domocentr.pro/assets/cache/images/planirovka/d2-203/photo_5409100693714891465_y-500x375-5ca.webp",
+      "https://domocentr.pro/assets/cache/images/planirovka/d2-203/photo_5409100693714891466_y-x-d34.webp",
+      "https://domocentr.pro/assets/cache/images/planirovka/d2-203/photo_5409100693714891466_y-500x375-5ca.webp"
+    ],
+    "isPublished": false,
+    "createdAt": "2026-12-12T09:52:09+00:00"
+  },
+  {
+    "id": 70,
+    "slug": "o1-75",
+    "title": "Д2-75",
+    "technology": null,
+    "area": null,
+    "floors": null,
+    "price": null,
+    "shortDescription": "",
+    "description": "",
+    "coverImage": "https://domocentr.pro/assets/cache/images/assets/galleries/457/photo_5393527494486912458_y-500x375-7e2.jpg",
+    "gallery": [
+      "https://domocentr.pro/assets/cache/images/assets/galleries/457/photo_5393527494486912458_y-x-d34.webp",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/457/photo_5393527494486912458_y-500x375-7e2.jpg",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/457/photo_5393527494486912458_y-500x375-6d1.webp",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/457/photo_5393527494486912459_y-x-d34.webp"
+    ],
+    "floorPlans": [
+      "https://domocentr.pro/assets/cache/images/assets/galleries/457/photo_5393527494486912462_y-500x375-7e2.jpg",
+      "https://domocentr.pro/assets/cache/images/planirovka/d2-75/photo_5393527494486912463_y-x-d34.webp",
+      "https://domocentr.pro/assets/cache/images/planirovka/d2-75/photo_5393527494486912463_y-500x375-5ca.webp",
+      "https://domocentr.pro/assets/cache/images/planirovka/d2-75/photo_5393527494486912464_x-x-d34.webp",
+      "https://domocentr.pro/assets/cache/images/planirovka/d2-75/photo_5393527494486912464_x-500x375-5ca.webp"
+    ],
+    "isPublished": false,
+    "createdAt": "2026-12-12T09:52:13+00:00"
+  },
+  {
+    "id": 71,
+    "slug": "102",
+    "title": "О1-102",
+    "technology": null,
+    "area": null,
+    "floors": null,
+    "price": null,
+    "shortDescription": "",
+    "description": "",
+    "coverImage": "https://domocentr.pro/assets/cache/images/assets/galleries/465/photo_5231254073741799844_y%282%29-500x375-7e2.jpg",
+    "gallery": [
+      "https://domocentr.pro/assets/cache/images/assets/galleries/465/photo_5231254073741799844_y%282%29-x-d34.webp",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/465/photo_5231254073741799844_y%282%29-500x375-7e2.jpg",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/465/photo_5231254073741799844_y%282%29-500x375-6d1.webp",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/465/photo_5231254073741799845_y%282%29-x-d34.webp"
+    ],
+    "floorPlans": [
+      "https://domocentr.pro/assets/cache/images/assets/galleries/465/photo_5231254073741799845_y%282%29-500x375-7e2.jpg",
+      "https://domocentr.pro/assets/cache/images/proekty/b8df1e8d-0677-4cad-8753-4ceceb3f2723-x-d34.webp",
+      "https://domocentr.pro/assets/cache/images/proekty/b8df1e8d-0677-4cad-8753-4ceceb3f2723-500x375-5ca.webp"
+    ],
+    "isPublished": false,
+    "createdAt": "2026-12-12T09:52:16+00:00"
+  },
+  {
+    "id": 72,
+    "slug": "o1-100",
+    "title": "О1-100",
+    "technology": null,
+    "area": null,
+    "floors": null,
+    "price": null,
+    "shortDescription": "",
+    "description": "",
+    "coverImage": "https://domocentr.pro/assets/cache/images/assets/galleries/461/photo_5386787496798579224_y-500x375-7e2.jpg",
+    "gallery": [
+      "https://domocentr.pro/assets/cache/images/assets/galleries/461/photo_5386787496798579222_y-x-d34.webp",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/461/photo_5386787496798579222_y-500x375-7e2.jpg",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/461/photo_5386787496798579222_y-500x375-6d1.webp",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/461/photo_5386787496798579223_y-x-d34.webp"
+    ],
+    "floorPlans": [
+      "https://domocentr.pro/assets/cache/images/assets/galleries/461/photo_5386787496798579225_y-500x375-7e2.jpg",
+      "https://domocentr.pro/assets/cache/images/planirovka/o1-100/photo_5386787496798579226_y-x-d34.webp",
+      "https://domocentr.pro/assets/cache/images/planirovka/o1-100/photo_5386787496798579226_y-500x375-5ca.webp",
+      "https://domocentr.pro/assets/cache/images/planirovka/o1-100/photo_5386787496798579227_y-x-d34.webp",
+      "https://domocentr.pro/assets/cache/images/planirovka/o1-100/photo_5386787496798579227_y-500x375-5ca.webp"
+    ],
+    "isPublished": false,
+    "createdAt": "2026-12-12T09:52:18+00:00"
+  },
+  {
+    "id": 73,
+    "slug": "o1-125",
+    "title": "О1-125",
+    "technology": null,
+    "area": null,
+    "floors": null,
+    "price": null,
+    "shortDescription": "",
+    "description": "",
+    "coverImage": "https://domocentr.pro/assets/cache/images/assets/galleries/452/photo_5318925922600085463_w-500x375-7e2.jpg",
+    "gallery": [
+      "https://domocentr.pro/assets/cache/images/assets/galleries/452/photo_5318925922600085460_w-x-d34.webp",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/452/photo_5318925922600085460_w-500x375-7e2.jpg",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/452/photo_5318925922600085460_w-500x375-6d1.webp",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/452/photo_5318925922600085461_w-x-d34.webp"
+    ],
+    "floorPlans": [
+      "https://domocentr.pro/assets/cache/images/assets/galleries/452/photo_5318925922600085463_w-500x375-7e2.jpg",
+      "https://domocentr.pro/assets/cache/images/planirovka/o1-125/photo_5318925922600085462_y-x-d34.webp",
+      "https://domocentr.pro/assets/cache/images/planirovka/o1-125/photo_5318925922600085462_y-500x375-5ca.webp"
+    ],
+    "isPublished": false,
+    "createdAt": "2026-12-12T09:52:21+00:00"
+  },
+  {
+    "id": 74,
+    "slug": "o1-1301",
+    "title": "О1-130",
+    "technology": null,
+    "area": null,
+    "floors": null,
+    "price": null,
+    "shortDescription": "",
+    "description": "",
+    "coverImage": "https://domocentr.pro/assets/cache/images/assets/galleries/468/photo_5350679977324046422_y-500x375-7e2.jpg",
+    "gallery": [
+      "https://domocentr.pro/assets/cache/images/assets/galleries/468/photo_5350679977324046422_y-x-d34.webp",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/468/photo_5350679977324046422_y-500x375-7e2.jpg",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/468/photo_5350679977324046422_y-500x375-6d1.webp",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/468/photo_5350679977324046423_y-x-d34.webp"
+    ],
+    "floorPlans": [
+      "https://domocentr.pro/assets/cache/images/assets/galleries/468/photo_5350679977324046426_y-500x375-7e2.jpg",
+      "https://domocentr.pro/assets/cache/images/planirovka/01-60/o1-130/photo_5350679977324046425_y-x-d34.webp",
+      "https://domocentr.pro/assets/cache/images/planirovka/01-60/o1-130/photo_5350679977324046425_y-500x375-5ca.webp"
+    ],
+    "isPublished": false,
+    "createdAt": "2026-12-12T09:52:23+00:00"
+  },
+  {
+    "id": 75,
+    "slug": "o1-60",
+    "title": "О1-60",
+    "technology": null,
+    "area": null,
+    "floors": null,
+    "price": null,
+    "shortDescription": "",
+    "description": "",
+    "coverImage": "https://domocentr.pro/assets/cache/images/assets/galleries/446/photo_5395779294300599657_y-500x375-7e2.jpg",
+    "gallery": [
+      "https://domocentr.pro/assets/cache/images/assets/galleries/446/photo_5395779294300599657_y-x-d34.webp",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/446/photo_5395779294300599657_y-500x375-6d1.webp"
+    ],
+    "floorPlans": [
+      "https://domocentr.pro/assets/cache/images/assets/galleries/446/photo_5395779294300599657_y-500x375-7e2.jpg",
+      "https://domocentr.pro/assets/cache/images/planirovka/01-60/photo_5395779294300599656_y-x-d34.webp",
+      "https://domocentr.pro/assets/cache/images/planirovka/01-60/photo_5395779294300599656_y-500x375-5ca.webp"
+    ],
+    "isPublished": false,
+    "createdAt": "2026-12-12T09:52:25+00:00"
+  },
+  {
+    "id": 76,
+    "slug": "o1-131",
+    "title": "О1-131",
+    "technology": null,
+    "area": null,
+    "floors": null,
+    "price": null,
+    "shortDescription": "",
+    "description": "",
+    "coverImage": "https://domocentr.pro/assets/cache/images/assets/galleries/464/photo_5339560483088361712_y-500x375-7e2.jpg",
+    "gallery": [
+      "https://domocentr.pro/assets/cache/images/assets/galleries/464/photo_5339560483088361712_y-x-d34.webp",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/464/photo_5339560483088361712_y-500x375-7e2.jpg",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/464/photo_5339560483088361712_y-500x375-6d1.webp",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/464/photo_5339424985460109889_y-x-d34.webp"
+    ],
+    "floorPlans": [
+      "https://domocentr.pro/assets/cache/images/assets/galleries/464/photo_5339560483088361711_y-500x375-7e2.jpg",
+      "https://domocentr.pro/assets/cache/images/planirovka/o1-1301/photo_5339560483088361713_y-1-x-d34.webp",
+      "https://domocentr.pro/assets/cache/images/planirovka/o1-1301/photo_5339560483088361713_y-1-500x375-5ca.webp"
+    ],
+    "isPublished": false,
+    "createdAt": "2026-12-12T09:52:26+00:00"
+  },
+  {
+    "id": 77,
+    "slug": "blok",
+    "title": "Блок",
+    "technology": null,
+    "area": null,
+    "floors": null,
+    "price": null,
+    "shortDescription": "",
+    "description": "",
+    "coverImage": "https://domocentr.pro/assets/cache/images/assets/galleries/177/1_auto_x2_1_1689329376-500x375-7e2.jpg",
+    "gallery": [
+      "https://domocentr.pro/assets/cache/images/assets/galleries/177/e958dd03c506457b8cdea002c0b5c3e1_fhdr_1689329952-x-d34.webp",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/177/e958dd03c506457b8cdea002c0b5c3e1_fhdr_1689329952-500x375-7e2.jpg",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/177/e958dd03c506457b8cdea002c0b5c3e1_fhdr_1689329952-500x375-6d1.webp",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/177/0f6a0782be8742478cf80b4f1501d143_fhdr_1689329953-x-d34.webp"
+    ],
+    "floorPlans": [
+      "https://domocentr.pro/assets/cache/images/assets/galleries/177/1_auto_x2_1_1689329376-500x375-7e2.jpg",
+      "https://domocentr.pro/assets/cache/images/planirovka/1_1689329310-x-d34.webp",
+      "https://domocentr.pro/assets/cache/images/planirovka/1_1689329310-500x375-5ca.webp",
+      "https://domocentr.pro/assets/cache/images/planirovka/2_1689329310-x-d34.webp",
+      "https://domocentr.pro/assets/cache/images/planirovka/2_1689329310-500x375-5ca.webp"
+    ],
+    "isPublished": false,
+    "createdAt": "2026-12-12T09:52:29+00:00"
+  },
+  {
+    "id": 78,
+    "slug": "elbrus",
+    "title": "Эльбрус",
+    "technology": "sip",
+    "area": null,
+    "floors": 1,
+    "price": null,
+    "shortDescription": "",
+    "description": "",
+    "coverImage": "https://domocentr.pro/assets/cache/images/assets/galleries/369/1_5__Photo_1647544710-500x375-7e2.jpg",
+    "gallery": [
+      "https://domocentr.pro/assets/cache/images/assets/galleries/369/1_6__Photo_1647544711-x-d34.webp",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/369/1_6__Photo_1647544711-500x375-7e2.jpg",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/369/1_6__Photo_1647544711-500x375-6d1.webp",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/369/1_2__Photo_1647544711-x-d34.webp"
+    ],
+    "floorPlans": [
+      "https://domocentr.pro/assets/cache/images/assets/galleries/369/1_5__Photo_1647544710-500x375-7e2.jpg",
+      "https://domocentr.pro/assets/cache/images/planirovka/251221_AF94CBB0129A46448_PLAN_1647544711-x-d34.webp",
+      "https://domocentr.pro/assets/cache/images/planirovka/251221_AF94CBB0129A46448_PLAN_1647544711-500x375-5ca.webp"
+    ],
+    "isPublished": false,
+    "createdAt": "2026-12-12T09:52:31+00:00"
+  },
+  {
+    "id": 79,
+    "slug": "filadelfiya",
+    "title": "Филадельфия",
+    "technology": null,
+    "area": null,
+    "floors": null,
+    "price": null,
+    "shortDescription": "",
+    "description": "",
+    "coverImage": "https://domocentr.pro/assets/cache/images/assets/galleries/357/8faf2fa493814e7aaccd7c24fea129b6_fhdr_1581331826-500x375-7e2.jpg",
+    "gallery": [
+      "https://domocentr.pro/assets/cache/images/assets/galleries/357/f6caf101e53741be999f8cc797e9fadd_fhdr_1581331827-x-d34.webp",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/357/f6caf101e53741be999f8cc797e9fadd_fhdr_1581331827-500x375-7e2.jpg",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/357/f6caf101e53741be999f8cc797e9fadd_fhdr_1581331827-500x375-6d1.webp",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/357/28c51afa2c5b49419c32eca2e65bdf58_fhdr_1581331827-x-d34.webp"
+    ],
+    "floorPlans": [
+      "https://domocentr.pro/assets/cache/images/assets/galleries/357/8faf2fa493814e7aaccd7c24fea129b6_fhdr_1581331826-500x375-7e2.jpg",
+      "https://domocentr.pro/assets/cache/images/planirovka/071119_filadelfiya_01_1581331827-x-d34.webp",
+      "https://domocentr.pro/assets/cache/images/planirovka/071119_filadelfiya_01_1581331827-500x375-5ca.webp",
+      "https://domocentr.pro/assets/cache/images/planirovka/071119_filadelfiya_02_1581331827-x-d34.webp",
+      "https://domocentr.pro/assets/cache/images/planirovka/071119_filadelfiya_02_1581331827-500x375-5ca.webp"
+    ],
+    "isPublished": false,
+    "createdAt": "2026-12-12T09:52:33+00:00"
+  },
+  {
+    "id": 80,
+    "slug": "vygodnyy",
+    "title": "Выгодный",
+    "technology": "sip",
+    "area": null,
+    "floors": null,
+    "price": null,
+    "shortDescription": "",
+    "description": "",
+    "coverImage": "https://domocentr.pro/assets/cache/images/assets/galleries/264/Sample0010_1612982377-500x375-7e2.jpg",
+    "gallery": [
+      "https://domocentr.pro/assets/cache/images/assets/galleries/264/Sample0016_1612982377-x-d34.webp",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/264/Sample0016_1612982377-500x375-7e2.jpg",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/264/Sample0016_1612982377-500x375-6d1.webp",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/264/Sample0014_1612982377-x-d34.webp"
+    ],
+    "floorPlans": [
+      "https://domocentr.pro/assets/cache/images/assets/galleries/264/Sample0010_1612982377-500x375-7e2.jpg",
+      "https://domocentr.pro/assets/cache/images/planirovka/1vygodnyj_01_1612937656-x-d34.webp",
+      "https://domocentr.pro/assets/cache/images/planirovka/1vygodnyj_01_1612937656-500x375-5ca.webp",
+      "https://domocentr.pro/assets/cache/images/planirovka/1vygodnyj_02_1612937656-x-d34.webp",
+      "https://domocentr.pro/assets/cache/images/planirovka/1vygodnyj_02_1612937656-500x375-5ca.webp"
+    ],
+    "isPublished": false,
+    "createdAt": "2026-12-12T09:52:36+00:00"
+  },
+  {
+    "id": 81,
+    "slug": "vygodnyy-s-garazhom",
+    "title": "Выгодный, с гаражом",
+    "technology": "sip",
+    "area": null,
+    "floors": null,
+    "price": null,
+    "shortDescription": "",
+    "description": "",
+    "coverImage": "https://domocentr.pro/assets/cache/images/assets/galleries/271/wygodny1_FRONT_1200_1538686131-500x375-7e2.jpg",
+    "gallery": [
+      "https://domocentr.pro/assets/cache/images/assets/galleries/271/wygodny1_salon2_1200_1_1538686132-x-d34.webp",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/271/wygodny1_salon2_1200_1_1538686132-500x375-7e2.jpg",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/271/wygodny1_salon2_1200_1_1538686132-500x375-6d1.webp",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/271/wygodny1_salon1_1200_1538686132-x-d34.webp"
+    ],
+    "floorPlans": [
+      "https://domocentr.pro/assets/cache/images/assets/galleries/271/wygodny1_FRONT_1200_1538686131-500x375-7e2.jpg",
+      "https://domocentr.pro/assets/cache/images/planirovka/wygodny1_parter_1538686133-x-d34.webp",
+      "https://domocentr.pro/assets/cache/images/planirovka/wygodny1_parter_1538686133-500x375-5ca.webp",
+      "https://domocentr.pro/assets/cache/images/planirovka/wygodny1_pietro_1538686133-x-d34.webp",
+      "https://domocentr.pro/assets/cache/images/planirovka/wygodny1_pietro_1538686133-500x375-5ca.webp"
+    ],
+    "isPublished": false,
+    "createdAt": "2026-12-12T09:52:40+00:00"
+  },
+  {
+    "id": 82,
+    "slug": "produmannyy",
+    "title": "Продуманный",
+    "technology": null,
+    "area": null,
+    "floors": null,
+    "price": null,
+    "shortDescription": "",
+    "description": "",
+    "coverImage": "https://domocentr.pro/assets/cache/images/assets/galleries/278/doskonaly1_en_FRONT_1200_1538687406-500x375-7e2.jpg",
+    "gallery": [
+      "https://domocentr.pro/assets/cache/images/assets/galleries/278/doskonaly1_en_salon2_1200_1538687407-x-d34.webp",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/278/doskonaly1_en_salon2_1200_1538687407-500x375-7e2.jpg",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/278/doskonaly1_en_salon2_1200_1538687407-500x375-6d1.webp",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/278/doskonaly1_en_kuchnia_1200_1538687407-x-d34.webp"
+    ],
+    "floorPlans": [
+      "https://domocentr.pro/assets/cache/images/assets/galleries/278/doskonaly1_en_FRONT_1200_1538687406-500x375-7e2.jpg",
+      "https://domocentr.pro/assets/cache/images/planirovka/doskonaly1EN_parter_1538687407-x-d34.webp",
+      "https://domocentr.pro/assets/cache/images/planirovka/doskonaly1EN_parter_1538687407-500x375-5ca.webp",
+      "https://domocentr.pro/assets/cache/images/planirovka/doskonaly1EN_pietro_1538687408-x-d34.webp",
+      "https://domocentr.pro/assets/cache/images/planirovka/doskonaly1EN_pietro_1538687408-500x375-5ca.webp"
+    ],
+    "isPublished": false,
+    "createdAt": "2026-12-12T09:52:43+00:00"
+  },
+  {
+    "id": 83,
+    "slug": "gostevoy",
+    "title": "Гостевой",
+    "technology": "sip",
+    "area": null,
+    "floors": 1,
+    "price": null,
+    "shortDescription": "",
+    "description": "",
+    "coverImage": "https://domocentr.pro/assets/cache/images/assets/galleries/372/1_6__Photo_fhdr_1647542531-500x375-7e2.jpg",
+    "gallery": [
+      "https://domocentr.pro/assets/cache/images/assets/galleries/372/1_1__Photo_fhdr_1647542532-x-d34.webp",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/372/1_1__Photo_fhdr_1647542532-500x375-7e2.jpg",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/372/1_1__Photo_fhdr_1647542532-500x375-6d1.webp",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/372/1_2__Photo_fhdr_1647542531-x-d34.webp"
+    ],
+    "floorPlans": [
+      "https://domocentr.pro/assets/cache/images/assets/galleries/372/1_6__Photo_fhdr_1647542531-500x375-7e2.jpg",
+      "https://domocentr.pro/assets/cache/images/planirovka/jpg_1647542532-x-d34.webp",
+      "https://domocentr.pro/assets/cache/images/planirovka/jpg_1647542532-500x375-5ca.webp"
+    ],
+    "isPublished": false,
+    "createdAt": "2026-12-12T09:52:45+00:00"
+  },
+  {
+    "id": 84,
+    "slug": "topdom",
+    "title": "ТОПдом",
+    "technology": "sip",
+    "area": null,
+    "floors": 1,
+    "price": null,
+    "shortDescription": "",
+    "description": "",
+    "coverImage": "https://domocentr.pro/assets/cache/images/assets/galleries/360/Sample0036_1612982262-500x375-7e2.jpg",
+    "gallery": [
+      "https://domocentr.pro/assets/cache/images/assets/galleries/360/Sample0040_1613288013-x-d34.webp",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/360/Sample0040_1613288013-500x375-7e2.jpg",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/360/Sample0040_1613288013-500x375-6d1.webp",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/360/Sample0042_1612982263-x-d34.webp"
+    ],
+    "floorPlans": [
+      "https://domocentr.pro/assets/cache/images/assets/galleries/360/Sample0036_1612982262-500x375-7e2.jpg",
+      "https://domocentr.pro/assets/cache/images/planirovka/jpg_1612937597-x-d34.webp",
+      "https://domocentr.pro/assets/cache/images/planirovka/jpg_1612937597-500x375-5ca.webp"
+    ],
+    "isPublished": false,
+    "createdAt": "2026-12-12T09:52:48+00:00"
+  },
+  {
+    "id": 85,
+    "slug": "virrrat",
+    "title": "Вирррат",
+    "technology": "sip",
+    "area": null,
+    "floors": 1,
+    "price": null,
+    "shortDescription": "",
+    "description": "",
+    "coverImage": "https://domocentr.pro/assets/cache/images/assets/galleries/386/1_virrat_1673545835-500x375-7e2.jpg",
+    "gallery": [
+      "https://domocentr.pro/assets/cache/images/assets/galleries/386/4_virrat_1673545836-x-d34.webp",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/386/4_virrat_1673545836-500x375-7e2.jpg",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/386/4_virrat_1673545836-500x375-6d1.webp",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/386/3_virrat_1673545836-x-d34.webp"
+    ],
+    "floorPlans": [
+      "https://domocentr.pro/assets/cache/images/assets/galleries/386/1_virrat_1673545835-500x375-7e2.jpg",
+      "https://domocentr.pro/assets/cache/images/planirovka/proekt_virrat_min2_1673545836-x-d34.webp",
+      "https://domocentr.pro/assets/cache/images/planirovka/proekt_virrat_min2_1673545836-500x375-5ca.webp"
+    ],
+    "isPublished": false,
+    "createdAt": "2026-12-12T09:52:51+00:00"
+  },
+  {
+    "id": 86,
+    "slug": "koncept",
+    "title": "Концепт",
+    "technology": null,
+    "area": null,
+    "floors": 1,
+    "price": null,
+    "shortDescription": "",
+    "description": "",
+    "coverImage": "https://domocentr.pro/assets/cache/images/assets/galleries/342/WhatsApp_Image_20191207_at_171516_1_fhdr_1581297493-500x375-7e2.jpg",
+    "gallery": [
+      "https://domocentr.pro/assets/cache/images/assets/galleries/342/WhatsApp_Image_20191207_at_180915_fhdr_1581297494-x-d34.webp",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/342/WhatsApp_Image_20191207_at_180915_fhdr_1581297494-500x375-7e2.jpg",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/342/WhatsApp_Image_20191207_at_180915_fhdr_1581297494-500x375-6d1.webp",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/342/WhatsApp_Image_20191207_at_180914_1_fhdr_1581297494-x-d34.webp"
+    ],
+    "floorPlans": [
+      "https://domocentr.pro/assets/cache/images/assets/galleries/342/WhatsApp_Image_20191207_at_171516_1_fhdr_1581297493-500x375-7e2.jpg",
+      "https://domocentr.pro/assets/cache/images/planirovka/210119_z500_01_1581297494-x-d34.webp",
+      "https://domocentr.pro/assets/cache/images/planirovka/210119_z500_01_1581297494-500x375-5ca.webp"
+    ],
+    "isPublished": false,
+    "createdAt": "2026-12-12T09:52:54+00:00"
+  },
+  {
+    "id": 87,
+    "slug": "optimum",
+    "title": "Оптимум",
+    "technology": null,
+    "area": null,
+    "floors": null,
+    "price": null,
+    "shortDescription": "",
+    "description": "",
+    "coverImage": "https://domocentr.pro/assets/cache/images/assets/galleries/356/1_fhdr_1581331733-500x375-7e2.jpg",
+    "gallery": [
+      "https://domocentr.pro/assets/cache/images/assets/galleries/356/2_fhdr_1581331733-x-d34.webp",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/356/2_fhdr_1581331733-500x375-7e2.jpg",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/356/2_fhdr_1581331733-500x375-6d1.webp",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/356/3_fhdr_1581331733-x-d34.webp"
+    ],
+    "floorPlans": [
+      "https://domocentr.pro/assets/cache/images/assets/galleries/356/1_fhdr_1581331733-500x375-7e2.jpg",
+      "https://domocentr.pro/assets/cache/images/planirovka/200819_Faxverk_kombi_1581331733-x-d34.webp",
+      "https://domocentr.pro/assets/cache/images/planirovka/200819_Faxverk_kombi_1581331733-500x375-5ca.webp",
+      "https://domocentr.pro/assets/cache/images/planirovka/200819_Faxverk_kombi_2_1581331733-x-d34.webp",
+      "https://domocentr.pro/assets/cache/images/planirovka/200819_Faxverk_kombi_2_1581331733-500x375-5ca.webp"
+    ],
+    "isPublished": false,
+    "createdAt": "2026-12-12T09:53:13+00:00"
+  },
+  {
+    "id": 88,
+    "slug": "flethaus",
+    "title": "Флэтхаус",
+    "technology": "sip",
+    "area": null,
+    "floors": 1,
+    "price": null,
+    "shortDescription": "",
+    "description": "",
+    "coverImage": "https://domocentr.pro/assets/cache/images/assets/galleries/375/1_3__Photo_fhdr_1647546861-500x375-7e2.jpg",
+    "gallery": [
+      "https://domocentr.pro/assets/cache/images/assets/galleries/375/1_4__Photo_fhdr_1647546861-x-d34.webp",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/375/1_4__Photo_fhdr_1647546861-500x375-7e2.jpg",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/375/1_4__Photo_fhdr_1647546861-500x375-6d1.webp",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/375/1_2__Photo_fhdr_1647546861-x-d34.webp"
+    ],
+    "floorPlans": [
+      "https://domocentr.pro/assets/cache/images/assets/galleries/375/1_3__Photo_fhdr_1647546861-500x375-7e2.jpg",
+      "https://domocentr.pro/assets/cache/images/planirovka/130121_yulya_zavod_3_1etazh_1647546862-x-d34.webp",
+      "https://domocentr.pro/assets/cache/images/planirovka/130121_yulya_zavod_3_1etazh_1647546862-500x375-5ca.webp"
+    ],
+    "isPublished": false,
+    "createdAt": "2026-12-12T09:53:18+00:00"
+  },
+  {
+    "id": 89,
+    "slug": "privlekatelnyy-s-garazhom",
+    "title": "Привлекательный, с гаражом",
+    "technology": null,
+    "area": null,
+    "floors": null,
+    "price": null,
+    "shortDescription": "",
+    "description": "",
+    "coverImage": "https://domocentr.pro/assets/cache/images/assets/galleries/270/atrakcyjny3A_FRONT1_1200_1538685958-500x375-7e2.jpg",
+    "gallery": [
+      "https://domocentr.pro/assets/cache/images/assets/galleries/270/atrakcyjny3A_TYL_1200_1538685960-x-d34.webp",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/270/atrakcyjny3A_TYL_1200_1538685960-500x375-7e2.jpg",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/270/atrakcyjny3A_TYL_1200_1538685960-500x375-6d1.webp",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/270/atrakcyjny3A_salon3_1200_1538685959-x-d34.webp"
+    ],
+    "floorPlans": [
+      "https://domocentr.pro/assets/cache/images/assets/galleries/270/atrakcyjny3A_FRONT1_1200_1538685958-500x375-7e2.jpg",
+      "https://domocentr.pro/assets/cache/images/planirovka/atrakcyjny3A_parter_1538685960-x-d34.webp",
+      "https://domocentr.pro/assets/cache/images/planirovka/atrakcyjny3A_parter_1538685960-500x375-5ca.webp",
+      "https://domocentr.pro/assets/cache/images/planirovka/atrakcyjny3A_pietro_1538685960-x-d34.webp",
+      "https://domocentr.pro/assets/cache/images/planirovka/atrakcyjny3A_pietro_1538685960-500x375-5ca.webp"
+    ],
+    "isPublished": false,
+    "createdAt": "2026-12-12T09:53:19+00:00"
+  },
+  {
+    "id": 90,
+    "slug": "s-harakterom-2-dom-s-2-svetom",
+    "title": "С характером 2. Дом с 2 светом",
+    "technology": null,
+    "area": null,
+    "floors": null,
+    "price": null,
+    "shortDescription": "",
+    "description": "",
+    "coverImage": "https://domocentr.pro/assets/cache/images/assets/galleries/277/z_charakterem1_FRONT_1200_1538686940-500x375-7e2.jpg",
+    "gallery": [
+      "https://domocentr.pro/assets/cache/images/assets/galleries/277/z_charakterem1_TYL_1200_1538686941-x-d34.webp",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/277/z_charakterem1_TYL_1200_1538686941-500x375-7e2.jpg",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/277/z_charakterem1_TYL_1200_1538686941-500x375-6d1.webp",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/277/z_charakterem1_sypialnia_1200_1538686941-x-d34.webp"
+    ],
+    "floorPlans": [
+      "https://domocentr.pro/assets/cache/images/assets/galleries/277/z_charakterem1_FRONT_1200_1538686940-500x375-7e2.jpg",
+      "https://domocentr.pro/assets/cache/images/planirovka/z_charakterem1_parter_1538686942-x-d34.webp",
+      "https://domocentr.pro/assets/cache/images/planirovka/z_charakterem1_parter_1538686942-500x375-5ca.webp",
+      "https://domocentr.pro/assets/cache/images/planirovka/z_charakterem1_pietro_1538686942-x-d34.webp",
+      "https://domocentr.pro/assets/cache/images/planirovka/z_charakterem1_pietro_1538686942-500x375-5ca.webp"
+    ],
+    "isPublished": false,
+    "createdAt": "2026-12-12T09:53:21+00:00"
+  },
+  {
+    "id": 91,
+    "slug": "nordik-170",
+    "title": "Нордик 170",
+    "technology": null,
+    "area": null,
+    "floors": null,
+    "price": null,
+    "shortDescription": "",
+    "description": "",
+    "coverImage": "https://domocentr.pro/assets/cache/images/assets/galleries/352/_2_fhdr_1581331325-500x375-7e2.jpg",
+    "gallery": [
+      "https://domocentr.pro/assets/cache/images/assets/galleries/352/_1_fhdr_1581331326-x-d34.webp",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/352/_1_fhdr_1581331326-500x375-7e2.jpg",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/352/_1_fhdr_1581331326-500x375-6d1.webp",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/352/_4_fhdr_1581331326-x-d34.webp"
+    ],
+    "floorPlans": [
+      "https://domocentr.pro/assets/cache/images/assets/galleries/352/_2_fhdr_1581331325-500x375-7e2.jpg",
+      "https://domocentr.pro/assets/cache/images/planirovka/_Nordic170_1_1581331326-x-d34.webp",
+      "https://domocentr.pro/assets/cache/images/planirovka/_Nordic170_1_1581331326-500x375-5ca.webp",
+      "https://domocentr.pro/assets/cache/images/planirovka/_Nordic170_2_1581331326-x-d34.webp",
+      "https://domocentr.pro/assets/cache/images/planirovka/_Nordic170_2_1581331326-500x375-5ca.webp"
+    ],
+    "isPublished": false,
+    "createdAt": "2026-12-12T09:53:23+00:00"
+  },
+  {
+    "id": 92,
+    "slug": "lenta-132",
+    "title": "Лента 132",
+    "technology": "sip",
+    "area": null,
+    "floors": null,
+    "price": null,
+    "shortDescription": "",
+    "description": "",
+    "coverImage": "https://domocentr.pro/assets/cache/images/assets/galleries/371/1_1__Photo_fhdr_1647541667-500x375-7e2.jpg",
+    "gallery": [
+      "https://domocentr.pro/assets/cache/images/assets/galleries/371/1_5__Photo_fhdr_1647541668-x-d34.webp",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/371/1_5__Photo_fhdr_1647541668-500x375-7e2.jpg",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/371/1_5__Photo_fhdr_1647541668-500x375-6d1.webp",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/371/1_4__Photo_fhdr_1647541996-x-d34.webp"
+    ],
+    "floorPlans": [
+      "https://domocentr.pro/assets/cache/images/assets/galleries/371/1_1__Photo_fhdr_1647541667-500x375-7e2.jpg",
+      "https://domocentr.pro/assets/cache/images/planirovka/1_1647541951-x-d34.webp",
+      "https://domocentr.pro/assets/cache/images/planirovka/1_1647541951-500x375-5ca.webp",
+      "https://domocentr.pro/assets/cache/images/planirovka/2_1647541951-x-d34.webp",
+      "https://domocentr.pro/assets/cache/images/planirovka/2_1647541951-500x375-5ca.webp"
+    ],
+    "isPublished": false,
+    "createdAt": "2026-12-12T09:53:25+00:00"
+  },
+  {
+    "id": 93,
+    "slug": "helsinki",
+    "title": "Хельсинки",
+    "technology": null,
+    "area": null,
+    "floors": 1,
+    "price": null,
+    "shortDescription": "",
+    "description": "",
+    "coverImage": "https://domocentr.pro/assets/cache/images/assets/galleries/188/22_fhdr_1581331945-500x375-7e2.jpg",
+    "gallery": [
+      "https://domocentr.pro/assets/cache/images/assets/galleries/188/55_fhdr_1581331946-x-d34.webp",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/188/55_fhdr_1581331946-500x375-7e2.jpg",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/188/55_fhdr_1581331946-500x375-6d1.webp",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/188/11_fhdr_1581331945-x-d34.webp"
+    ],
+    "floorPlans": [
+      "https://domocentr.pro/assets/cache/images/assets/galleries/188/22_fhdr_1581331945-500x375-7e2.jpg",
+      "https://domocentr.pro/assets/cache/images/planirovka/jpg_1581331946-x-d34.webp",
+      "https://domocentr.pro/assets/cache/images/planirovka/jpg_1581331946-500x375-5ca.webp"
+    ],
+    "isPublished": false,
+    "createdAt": "2026-12-12T09:53:29+00:00"
+  },
+  {
+    "id": 94,
+    "slug": "smartdom",
+    "title": "СмартДОМ",
+    "technology": null,
+    "area": null,
+    "floors": null,
+    "price": null,
+    "shortDescription": "",
+    "description": "",
+    "coverImage": "https://domocentr.pro/assets/cache/images/assets/galleries/355/2smart_fhdr_1581331572-500x375-7e2.jpg",
+    "gallery": [
+      "https://domocentr.pro/assets/cache/images/assets/galleries/355/4smart_fhdr_1581331573-x-d34.webp",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/355/4smart_fhdr_1581331573-500x375-7e2.jpg",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/355/4smart_fhdr_1581331573-500x375-6d1.webp",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/355/3smart_fhdr_1581331573-x-d34.webp"
+    ],
+    "floorPlans": [
+      "https://domocentr.pro/assets/cache/images/assets/galleries/355/2smart_fhdr_1581331572-500x375-7e2.jpg",
+      "https://domocentr.pro/assets/cache/images/planirovka/081219_smartdom1_01_1581331573-x-d34.webp",
+      "https://domocentr.pro/assets/cache/images/planirovka/081219_smartdom1_01_1581331573-500x375-5ca.webp",
+      "https://domocentr.pro/assets/cache/images/planirovka/081219_smartdom1_02_1581331573-x-d34.webp",
+      "https://domocentr.pro/assets/cache/images/planirovka/081219_smartdom1_02_1581331573-500x375-5ca.webp"
+    ],
+    "isPublished": false,
+    "createdAt": "2026-12-12T09:53:34+00:00"
+  },
+  {
+    "id": 95,
+    "slug": "niagara-modern",
+    "title": "Ниагара Модерн",
+    "technology": "sip",
+    "area": null,
+    "floors": null,
+    "price": null,
+    "shortDescription": "",
+    "description": "",
+    "coverImage": "https://domocentr.pro/assets/cache/images/assets/galleries/374/_1647546583-500x375-7e2.jpg",
+    "gallery": [
+      "https://domocentr.pro/assets/cache/images/assets/galleries/374/5_fhdr_1647546584-x-d34.webp",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/374/5_fhdr_1647546584-500x375-7e2.jpg",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/374/5_fhdr_1647546584-500x375-6d1.webp",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/374/4_fhdr_1647546584-x-d34.webp"
+    ],
+    "floorPlans": [
+      "https://domocentr.pro/assets/cache/images/assets/galleries/374/_1647546583-500x375-7e2.jpg",
+      "https://domocentr.pro/assets/cache/images/planirovka/_1__kopiya_1647546584-x-d34.webp",
+      "https://domocentr.pro/assets/cache/images/planirovka/_1__kopiya_1647546584-500x375-5ca.webp",
+      "https://domocentr.pro/assets/cache/images/planirovka/_2__kopiya_1647546587-x-d34.webp",
+      "https://domocentr.pro/assets/cache/images/planirovka/_2__kopiya_1647546587-500x375-5ca.webp"
+    ],
+    "isPublished": false,
+    "createdAt": "2026-12-12T09:53:36+00:00"
+  },
+  {
+    "id": 96,
+    "slug": "alfadom",
+    "title": "Альфадом",
+    "technology": "gazobeton",
+    "area": null,
+    "floors": 1,
+    "price": null,
+    "shortDescription": "",
+    "description": "",
+    "coverImage": "https://domocentr.pro/assets/cache/images/assets/galleries/362/_Photo__6_fhdr_1616688808-500x375-7e2.jpg",
+    "gallery": [
+      "https://domocentr.pro/assets/cache/images/assets/galleries/362/_Photo__3_fhdr_1616688809-x-d34.webp",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/362/_Photo__3_fhdr_1616688809-500x375-7e2.jpg",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/362/_Photo__3_fhdr_1616688809-500x375-6d1.webp",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/362/_Photo__4_fhdr_1616688808-x-d34.webp"
+    ],
+    "floorPlans": [
+      "https://domocentr.pro/assets/cache/images/assets/galleries/362/_Photo__6_fhdr_1616688808-500x375-7e2.jpg",
+      "https://domocentr.pro/assets/cache/images/planirovka/08112020_alfastroi_3_1_etazh_1616657995-x-d34.webp",
+      "https://domocentr.pro/assets/cache/images/planirovka/08112020_alfastroi_3_1_etazh_1616657995-500x375-5ca.webp"
+    ],
+    "isPublished": false,
+    "createdAt": "2026-12-12T09:53:41+00:00"
+  },
+  {
+    "id": 97,
+    "slug": "haytek-spb",
+    "title": "Хайтек СПБ",
+    "technology": "sip",
+    "area": null,
+    "floors": null,
+    "price": null,
+    "shortDescription": "",
+    "description": "",
+    "coverImage": "https://domocentr.pro/assets/cache/images/assets/galleries/370/1_6__Photo_fhdr_1647544899-500x375-7e2.jpg",
+    "gallery": [
+      "https://domocentr.pro/assets/cache/images/assets/galleries/370/1_1__Photo_fhdr_1647544900-x-d34.webp",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/370/1_1__Photo_fhdr_1647544900-500x375-7e2.jpg",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/370/1_1__Photo_fhdr_1647544900-500x375-6d1.webp",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/370/1_2__Photo_fhdr_1647544900-x-d34.webp"
+    ],
+    "floorPlans": [
+      "https://domocentr.pro/assets/cache/images/assets/galleries/370/1_6__Photo_fhdr_1647544899-500x375-7e2.jpg",
+      "https://domocentr.pro/assets/cache/images/planirovka/leningradskiedoma263718747_885847982296705_4387504462021559834_n_1_1647544900-x-d34.webp",
+      "https://domocentr.pro/assets/cache/images/planirovka/leningradskiedoma263718747_885847982296705_4387504462021559834_n_1_1647544900-500x375-5ca.webp",
+      "https://domocentr.pro/assets/cache/images/planirovka/leningradskiedoma263718747_885847982296705_4387504462021559834_n_2_1647544901-x-d34.webp",
+      "https://domocentr.pro/assets/cache/images/planirovka/leningradskiedoma263718747_885847982296705_4387504462021559834_n_2_1647544901-500x375-5ca.webp"
+    ],
+    "isPublished": false,
+    "createdAt": "2026-12-12T09:53:46+00:00"
+  },
+  {
+    "id": 98,
+    "slug": "agat",
+    "title": "Агат",
+    "technology": null,
+    "area": null,
+    "floors": null,
+    "price": null,
+    "shortDescription": "",
+    "description": "",
+    "coverImage": "https://domocentr.pro/assets/cache/images/assets/galleries/384/5_Photo__3_1673544967-500x375-7e2.jpg",
+    "gallery": [
+      "https://domocentr.pro/assets/cache/images/assets/galleries/384/5_Photo__8_1673544968-x-d34.webp",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/384/5_Photo__8_1673544968-500x375-7e2.jpg",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/384/5_Photo__8_1673544968-500x375-6d1.webp",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/384/5_Photo__7_1673544967-x-d34.webp"
+    ],
+    "floorPlans": [
+      "https://domocentr.pro/assets/cache/images/assets/galleries/384/5_Photo__3_1673544967-500x375-7e2.jpg",
+      "https://domocentr.pro/assets/cache/images/planirovka/1__kopiya_1673544968-x-d34.webp",
+      "https://domocentr.pro/assets/cache/images/planirovka/1__kopiya_1673544968-500x375-5ca.webp"
+    ],
+    "isPublished": false,
+    "createdAt": "2026-12-12T09:53:48+00:00"
+  },
+  {
+    "id": 99,
+    "slug": "finskiy",
+    "title": "Финский",
+    "technology": "sip",
+    "area": null,
+    "floors": 1,
+    "price": null,
+    "shortDescription": "",
+    "description": "",
+    "coverImage": "https://domocentr.pro/assets/cache/images/assets/galleries/366/_zavod_Photo__3_fhdr_1616688925-500x375-7e2.jpg",
+    "gallery": [
+      "https://domocentr.pro/assets/cache/images/assets/galleries/366/_zavod_Photo__6_fhdr_1616688971-x-d34.webp",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/366/_zavod_Photo__6_fhdr_1616688971-500x375-7e2.jpg",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/366/_zavod_Photo__6_fhdr_1616688971-500x375-6d1.webp",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/366/_zavod_Photo__5_fhdr_1616688925-x-d34.webp"
+    ],
+    "floorPlans": [
+      "https://domocentr.pro/assets/cache/images/assets/galleries/366/_zavod_Photo__3_fhdr_1616688925-500x375-7e2.jpg",
+      "https://domocentr.pro/assets/cache/images/planirovka/130121_yulya_zavod_3_1etazh_1616658138-x-d34.webp",
+      "https://domocentr.pro/assets/cache/images/planirovka/130121_yulya_zavod_3_1etazh_1616658138-500x375-5ca.webp"
+    ],
+    "isPublished": false,
+    "createdAt": "2026-12-12T09:53:51+00:00"
+  },
+  {
+    "id": 100,
+    "slug": "kvasnikovka-150",
+    "title": "Квасниковка 150",
+    "technology": "sip",
+    "area": null,
+    "floors": null,
+    "price": null,
+    "shortDescription": "",
+    "description": "",
+    "coverImage": "https://domocentr.pro/assets/cache/images/assets/galleries/373/1_1__Photo1222_1647542725-500x375-7e2.jpg",
+    "gallery": [
+      "https://domocentr.pro/assets/cache/images/assets/galleries/373/1_5__Photo_1647542725-x-d34.webp",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/373/1_5__Photo_1647542725-500x375-7e2.jpg",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/373/1_5__Photo_1647542725-500x375-6d1.webp",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/373/1_4__Photo_1647542725-x-d34.webp"
+    ],
+    "floorPlans": [
+      "https://domocentr.pro/assets/cache/images/assets/galleries/373/1_1__Photo1222_1647542725-500x375-7e2.jpg",
+      "https://domocentr.pro/assets/cache/images/planirovka/161121kvasnikovka_1_1647542725-x-d34.webp",
+      "https://domocentr.pro/assets/cache/images/planirovka/161121kvasnikovka_1_1647542725-500x375-5ca.webp",
+      "https://domocentr.pro/assets/cache/images/planirovka/161121kvasnikovka_2_1647542725-x-d34.webp",
+      "https://domocentr.pro/assets/cache/images/planirovka/161121kvasnikovka_2_1647542725-500x375-5ca.webp"
+    ],
+    "isPublished": false,
+    "createdAt": "2026-12-12T09:53:53+00:00"
+  },
+  {
+    "id": 101,
+    "slug": "kometa",
+    "title": "Комета",
+    "technology": "sip",
+    "area": null,
+    "floors": 1,
+    "price": null,
+    "shortDescription": "",
+    "description": "",
+    "coverImage": "https://domocentr.pro/assets/cache/images/assets/galleries/361/Sample0044_1612982226-500x375-7e2.jpg",
+    "gallery": [
+      "https://domocentr.pro/assets/cache/images/assets/galleries/361/Sample0050_1612982226-x-d34.webp",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/361/Sample0050_1612982226-500x375-7e2.jpg",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/361/Sample0050_1612982226-500x375-6d1.webp",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/361/Sample0048_1612982226-x-d34.webp"
+    ],
+    "floorPlans": [
+      "https://domocentr.pro/assets/cache/images/assets/galleries/361/Sample0044_1612982226-500x375-7e2.jpg",
+      "https://domocentr.pro/assets/cache/images/planirovka/_2svet_1612937585-x-d34.webp",
+      "https://domocentr.pro/assets/cache/images/planirovka/_2svet_1612937585-500x375-5ca.webp"
+    ],
+    "isPublished": false,
+    "createdAt": "2026-12-12T09:53:55+00:00"
+  },
+  {
+    "id": 102,
+    "slug": "villa-sochi",
+    "title": "Вилла Сочи",
+    "technology": "sip",
+    "area": null,
+    "floors": null,
+    "price": null,
+    "shortDescription": "",
+    "description": "",
+    "coverImage": "https://domocentr.pro/assets/cache/images/assets/galleries/380/2_fhdr_1647553004-500x375-7e2.jpg",
+    "gallery": [
+      "https://domocentr.pro/assets/cache/images/assets/galleries/380/e9d891e84d3747c981dfc3bdf1aaff94_fhdr_1647553004-x-d34.webp",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/380/e9d891e84d3747c981dfc3bdf1aaff94_fhdr_1647553004-500x375-7e2.jpg",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/380/e9d891e84d3747c981dfc3bdf1aaff94_fhdr_1647553004-500x375-6d1.webp",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/380/b57afe0f837046b7985e4678205d208c_fhdr_1647553005-x-d34.webp"
+    ],
+    "floorPlans": [
+      "https://domocentr.pro/assets/cache/images/assets/galleries/380/2_fhdr_1647553004-500x375-7e2.jpg",
+      "https://domocentr.pro/assets/cache/images/planirovka/1_1647553005-x-d34.webp",
+      "https://domocentr.pro/assets/cache/images/planirovka/1_1647553005-500x375-5ca.webp",
+      "https://domocentr.pro/assets/cache/images/planirovka/2_1647553005-x-d34.webp",
+      "https://domocentr.pro/assets/cache/images/planirovka/2_1647553005-500x375-5ca.webp"
+    ],
+    "isPublished": false,
+    "createdAt": "2026-12-12T09:53:57+00:00"
+  },
+  {
+    "id": 103,
+    "slug": "proekt-doma-viking",
+    "title": "Проект дома Викинг",
+    "technology": "sip",
+    "area": null,
+    "floors": null,
+    "price": null,
+    "shortDescription": "",
+    "description": "",
+    "coverImage": "https://domocentr.pro/assets/cache/images/assets/galleries/190/WhatsApp_Image_20200216_at_210659_fhdr_1587710727-500x375-7e2.jpg",
+    "gallery": [
+      "https://domocentr.pro/assets/cache/images/assets/galleries/190/WhatsApp_Image_20200216_at_211650_fhdr_1587710728-x-d34.webp",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/190/WhatsApp_Image_20200216_at_211650_fhdr_1587710728-500x375-7e2.jpg",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/190/WhatsApp_Image_20200216_at_211650_fhdr_1587710728-500x375-6d1.webp",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/190/WhatsApp_Image_20200216_at_211649_fhdr_1587710727-x-d34.webp"
+    ],
+    "floorPlans": [
+      "https://domocentr.pro/assets/cache/images/assets/galleries/190/WhatsApp_Image_20200216_at_210659_fhdr_1587710727-500x375-7e2.jpg",
+      "https://domocentr.pro/assets/cache/images/planirovka/d44c33a7ff911dae84266f5acc8699ab_fhdr_1587710728-x-d34.webp",
+      "https://domocentr.pro/assets/cache/images/planirovka/d44c33a7ff911dae84266f5acc8699ab_fhdr_1587710728-500x375-5ca.webp",
+      "https://domocentr.pro/assets/cache/images/planirovka/f39afce94bac58ca6ba4ef1444ba9e93_fhdr_1587710728-x-d34.webp",
+      "https://domocentr.pro/assets/cache/images/planirovka/f39afce94bac58ca6ba4ef1444ba9e93_fhdr_1587710728-500x375-5ca.webp"
+    ],
+    "isPublished": false,
+    "createdAt": "2026-12-12T09:53:59+00:00"
+  },
+  {
+    "id": 104,
+    "slug": "impala",
+    "title": "Импала",
+    "technology": null,
+    "area": null,
+    "floors": null,
+    "price": null,
+    "shortDescription": "",
+    "description": "",
+    "coverImage": "https://domocentr.pro/assets/cache/images/assets/galleries/315/1_1548278799-500x375-7e2.jpg",
+    "gallery": [
+      "https://domocentr.pro/assets/cache/images/assets/galleries/315/1_1548278799-x-d34.webp",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/315/1_1548278799-500x375-6d1.webp"
+    ],
+    "floorPlans": [
+      "https://domocentr.pro/assets/cache/images/assets/galleries/315/1_1548278799-500x375-7e2.jpg",
+      "https://domocentr.pro/assets/cache/images/planirovka/1_etazh_1548278732-x-d34.webp",
+      "https://domocentr.pro/assets/cache/images/planirovka/1_etazh_1548278732-500x375-5ca.webp",
+      "https://domocentr.pro/assets/cache/images/planirovka/2_etazh_1548278733-x-d34.webp",
+      "https://domocentr.pro/assets/cache/images/planirovka/2_etazh_1548278733-500x375-5ca.webp"
+    ],
+    "isPublished": false,
+    "createdAt": "2026-12-12T09:54:03+00:00"
+  },
+  {
+    "id": 105,
+    "slug": "alfa",
+    "title": "Альфа",
+    "technology": null,
+    "area": null,
+    "floors": null,
+    "price": null,
+    "shortDescription": "",
+    "description": "",
+    "coverImage": "https://domocentr.pro/assets/cache/images/assets/galleries/322/ARGB_color_fhdr_1558297217-500x375-7e2.jpg",
+    "gallery": [
+      "https://domocentr.pro/assets/cache/images/assets/galleries/322/2RGB_color_fhdr_1558297106-x-d34.webp",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/322/2RGB_color_fhdr_1558297106-500x375-7e2.jpg",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/322/2RGB_color_fhdr_1558297106-500x375-6d1.webp",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/322/1RGB_color_fhdr_1558297106-x-d34.webp"
+    ],
+    "floorPlans": [
+      "https://domocentr.pro/assets/cache/images/assets/galleries/322/ARGB_color_fhdr_1558297217-500x375-7e2.jpg",
+      "https://domocentr.pro/assets/cache/images/planirovka/11_01_19_a_1_izm_1558297107-x-d34.webp",
+      "https://domocentr.pro/assets/cache/images/planirovka/11_01_19_a_1_izm_1558297107-500x375-5ca.webp",
+      "https://domocentr.pro/assets/cache/images/planirovka/11_01_19_a_2_izm_1558297107-x-d34.webp",
+      "https://domocentr.pro/assets/cache/images/planirovka/11_01_19_a_2_izm_1558297107-500x375-5ca.webp"
+    ],
+    "isPublished": false,
+    "createdAt": "2026-12-12T09:54:05+00:00"
+  },
+  {
+    "id": 106,
+    "slug": "domino",
+    "title": "Домино",
+    "technology": null,
+    "area": null,
+    "floors": null,
+    "price": null,
+    "shortDescription": "",
+    "description": "",
+    "coverImage": "https://domocentr.pro/assets/cache/images/assets/galleries/217/K52_1537988180-500x375-7e2.jpg",
+    "gallery": [
+      "https://domocentr.pro/assets/cache/images/assets/galleries/217/K51_1537988181-x-d34.webp",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/217/K51_1537988181-500x375-7e2.jpg",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/217/K51_1537988181-500x375-6d1.webp",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/217/K52_1537988180-x-d34.webp"
+    ],
+    "floorPlans": [
+      "https://domocentr.pro/assets/cache/images/assets/galleries/217/K52_1537988180-500x375-7e2.jpg",
+      "https://domocentr.pro/assets/cache/images/planirovka/domino7_1537988181-x-d34.webp",
+      "https://domocentr.pro/assets/cache/images/planirovka/domino7_1537988181-500x375-5ca.webp",
+      "https://domocentr.pro/assets/cache/images/planirovka/domino8_1537988181-x-d34.webp",
+      "https://domocentr.pro/assets/cache/images/planirovka/domino8_1537988181-500x375-5ca.webp"
+    ],
+    "isPublished": false,
+    "createdAt": "2026-12-12T09:54:07+00:00"
+  },
+  {
+    "id": 107,
+    "slug": "monblan",
+    "title": "Монблан",
+    "technology": "sip",
+    "area": null,
+    "floors": null,
+    "price": null,
+    "shortDescription": "",
+    "description": "",
+    "coverImage": "https://domocentr.pro/assets/cache/images/assets/galleries/224/K132_1537989518-500x375-7e2.jpg",
+    "gallery": [
+      "https://domocentr.pro/assets/cache/images/assets/galleries/224/K131_1537989518-x-d34.webp",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/224/K131_1537989518-500x375-7e2.jpg",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/224/K131_1537989518-500x375-6d1.webp",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/224/K132_1537989518-x-d34.webp"
+    ],
+    "floorPlans": [
+      "https://domocentr.pro/assets/cache/images/assets/galleries/224/K132_1537989518-500x375-7e2.jpg",
+      "https://domocentr.pro/assets/cache/images/planirovka/monblan7_1537989391-x-d34.webp",
+      "https://domocentr.pro/assets/cache/images/planirovka/monblan7_1537989391-500x375-5ca.webp",
+      "https://domocentr.pro/assets/cache/images/planirovka/monblan8_1537989391-x-d34.webp",
+      "https://domocentr.pro/assets/cache/images/planirovka/monblan8_1537989391-500x375-5ca.webp"
+    ],
+    "isPublished": false,
+    "createdAt": "2026-12-12T09:54:09+00:00"
+  },
+  {
+    "id": 108,
+    "slug": "nordik",
+    "title": "Нордик",
+    "technology": null,
+    "area": null,
+    "floors": 1,
+    "price": null,
+    "shortDescription": "",
+    "description": "",
+    "coverImage": "https://domocentr.pro/assets/cache/images/assets/galleries/332/2_fhdr_1558299179-500x375-7e2.jpg",
+    "gallery": [
+      "https://domocentr.pro/assets/cache/images/assets/galleries/332/1RGB_color_fhdr_1558299179-x-d34.webp",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/332/1RGB_color_fhdr_1558299179-500x375-7e2.jpg",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/332/1RGB_color_fhdr_1558299179-500x375-6d1.webp",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/332/2RGB_color_fhdr_1558299179-x-d34.webp"
+    ],
+    "floorPlans": [
+      "https://domocentr.pro/assets/cache/images/assets/galleries/332/2_fhdr_1558299179-500x375-7e2.jpg",
+      "https://domocentr.pro/assets/cache/images/planirovka/jpg_1558299180-x-d34.webp",
+      "https://domocentr.pro/assets/cache/images/planirovka/jpg_1558299180-500x375-5ca.webp"
+    ],
+    "isPublished": false,
+    "createdAt": "2026-12-12T09:54:10+00:00"
+  },
+  {
+    "id": 109,
+    "slug": "sigma",
+    "title": "Сигма",
+    "technology": null,
+    "area": null,
+    "floors": null,
+    "price": null,
+    "shortDescription": "",
+    "description": "",
+    "coverImage": "https://domocentr.pro/assets/cache/images/assets/galleries/227/K161_1537990049-500x375-7e2.jpg",
+    "gallery": [
+      "https://domocentr.pro/assets/cache/images/assets/galleries/227/K162_1537990049-x-d34.webp",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/227/K162_1537990049-500x375-7e2.jpg",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/227/K162_1537990049-500x375-6d1.webp",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/227/K161_1537990049-x-d34.webp"
+    ],
+    "floorPlans": [
+      "https://domocentr.pro/assets/cache/images/assets/galleries/227/K161_1537990049-500x375-7e2.jpg",
+      "https://domocentr.pro/assets/cache/images/planirovka/sigma8_1537990050-x-d34.webp",
+      "https://domocentr.pro/assets/cache/images/planirovka/sigma8_1537990050-500x375-5ca.webp",
+      "https://domocentr.pro/assets/cache/images/planirovka/sigma7_1537990050-x-d34.webp",
+      "https://domocentr.pro/assets/cache/images/planirovka/sigma7_1537990050-500x375-5ca.webp"
+    ],
+    "isPublished": false,
+    "createdAt": "2026-12-12T09:54:12+00:00"
+  },
+  {
+    "id": 110,
+    "slug": "feniks",
+    "title": "Феникс",
+    "technology": "sip",
+    "area": null,
+    "floors": 1,
+    "price": null,
+    "shortDescription": "",
+    "description": "",
+    "coverImage": "https://domocentr.pro/assets/cache/images/assets/galleries/314/jpg_1548278532-500x375-7e2.jpg",
+    "gallery": [
+      "https://domocentr.pro/assets/cache/images/assets/galleries/314/jpg_1548278532-x-d34.webp",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/314/jpg_1548278532-500x375-6d1.webp"
+    ],
+    "floorPlans": [
+      "https://domocentr.pro/assets/cache/images/assets/galleries/314/jpg_1548278532-500x375-7e2.jpg",
+      "https://domocentr.pro/assets/cache/images/planirovka/jpg_1548278569-x-d34.webp",
+      "https://domocentr.pro/assets/cache/images/planirovka/jpg_1548278569-500x375-5ca.webp"
+    ],
+    "isPublished": false,
+    "createdAt": "2026-12-12T09:54:18+00:00"
+  },
+  {
+    "id": 111,
+    "slug": "rubin",
+    "title": "Рубин",
+    "technology": null,
+    "area": null,
+    "floors": null,
+    "price": null,
+    "shortDescription": "",
+    "description": "",
+    "coverImage": "https://domocentr.pro/assets/cache/images/assets/galleries/235/K251_1537992733-500x375-7e2.jpg",
+    "gallery": [
+      "https://domocentr.pro/assets/cache/images/assets/galleries/235/K252_1537992733-x-d34.webp",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/235/K252_1537992733-500x375-7e2.jpg",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/235/K252_1537992733-500x375-6d1.webp",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/235/K251_1537992733-x-d34.webp"
+    ],
+    "floorPlans": [
+      "https://domocentr.pro/assets/cache/images/assets/galleries/235/K251_1537992733-500x375-7e2.jpg",
+      "https://domocentr.pro/assets/cache/images/planirovka/rubin7_1537992734-x-d34.webp",
+      "https://domocentr.pro/assets/cache/images/planirovka/rubin7_1537992734-500x375-5ca.webp",
+      "https://domocentr.pro/assets/cache/images/planirovka/rubin8_1537992734-x-d34.webp",
+      "https://domocentr.pro/assets/cache/images/planirovka/rubin8_1537992734-500x375-5ca.webp"
+    ],
+    "isPublished": false,
+    "createdAt": "2026-12-12T09:54:21+00:00"
+  },
+  {
+    "id": 112,
+    "slug": "avrora",
+    "title": "Аврора",
+    "technology": null,
+    "area": null,
+    "floors": null,
+    "price": null,
+    "shortDescription": "",
+    "description": "",
+    "coverImage": "https://domocentr.pro/assets/cache/images/assets/galleries/216/K42_1537988041-500x375-7e2.jpg",
+    "gallery": [
+      "https://domocentr.pro/assets/cache/images/assets/galleries/216/K41_1537988041-x-d34.webp",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/216/K41_1537988041-500x375-7e2.jpg",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/216/K41_1537988041-500x375-6d1.webp",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/216/K42_1537988041-x-d34.webp"
+    ],
+    "floorPlans": [
+      "https://domocentr.pro/assets/cache/images/assets/galleries/216/K42_1537988041-500x375-7e2.jpg",
+      "https://domocentr.pro/assets/cache/images/planirovka/avrora7_1537988042-x-d34.webp",
+      "https://domocentr.pro/assets/cache/images/planirovka/avrora7_1537988042-500x375-5ca.webp",
+      "https://domocentr.pro/assets/cache/images/planirovka/avrora8_1537988042-x-d34.webp",
+      "https://domocentr.pro/assets/cache/images/planirovka/avrora8_1537988042-500x375-5ca.webp"
+    ],
+    "isPublished": false,
+    "createdAt": "2026-12-12T09:54:23+00:00"
+  },
+  {
+    "id": 113,
+    "slug": "siesta",
+    "title": "Сиеста",
+    "technology": null,
+    "area": null,
+    "floors": null,
+    "price": null,
+    "shortDescription": "",
+    "description": "",
+    "coverImage": "https://domocentr.pro/assets/cache/images/assets/galleries/230/K192_1537991512-500x375-7e2.jpg",
+    "gallery": [
+      "https://domocentr.pro/assets/cache/images/assets/galleries/230/K191_1537991513-x-d34.webp",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/230/K191_1537991513-500x375-7e2.jpg",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/230/K191_1537991513-500x375-6d1.webp",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/230/K192_1537991512-x-d34.webp"
+    ],
+    "floorPlans": [
+      "https://domocentr.pro/assets/cache/images/assets/galleries/230/K192_1537991512-500x375-7e2.jpg",
+      "https://domocentr.pro/assets/cache/images/planirovka/siesta7_1537991513-x-d34.webp",
+      "https://domocentr.pro/assets/cache/images/planirovka/siesta7_1537991513-500x375-5ca.webp",
+      "https://domocentr.pro/assets/cache/images/planirovka/siesta8_1537991513-x-d34.webp",
+      "https://domocentr.pro/assets/cache/images/planirovka/siesta8_1537991513-500x375-5ca.webp"
+    ],
+    "isPublished": false,
+    "createdAt": "2026-12-12T09:54:25+00:00"
+  },
+  {
+    "id": 114,
+    "slug": "luton",
+    "title": "Лутон",
+    "technology": null,
+    "area": null,
+    "floors": null,
+    "price": null,
+    "shortDescription": "",
+    "description": "",
+    "coverImage": "https://domocentr.pro/assets/cache/images/assets/galleries/317/1_1_fhdr_1548279184-500x375-7e2.jpg",
+    "gallery": [
+      "https://domocentr.pro/assets/cache/images/assets/galleries/317/1_1_fhdr_1548279184-x-d34.webp",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/317/1_1_fhdr_1548279184-500x375-6d1.webp"
+    ],
+    "floorPlans": [
+      "https://domocentr.pro/assets/cache/images/assets/galleries/317/1_1_fhdr_1548279184-500x375-7e2.jpg",
+      "https://domocentr.pro/assets/cache/images/planirovka/_1_etazh_1548279184-x-d34.webp",
+      "https://domocentr.pro/assets/cache/images/planirovka/_1_etazh_1548279184-500x375-5ca.webp",
+      "https://domocentr.pro/assets/cache/images/planirovka/_2_etazh_1548279184-x-d34.webp",
+      "https://domocentr.pro/assets/cache/images/planirovka/_2_etazh_1548279184-500x375-5ca.webp"
+    ],
+    "isPublished": false,
+    "createdAt": "2026-12-12T09:54:27+00:00"
+  },
+  {
+    "id": 115,
+    "slug": "trend",
+    "title": "Тренд",
+    "technology": null,
+    "area": null,
+    "floors": null,
+    "price": null,
+    "shortDescription": "",
+    "description": "",
+    "coverImage": "https://domocentr.pro/assets/cache/images/assets/galleries/231/K201_1537991681-500x375-7e2.jpg",
+    "gallery": [
+      "https://domocentr.pro/assets/cache/images/assets/galleries/231/K202_1537991682-x-d34.webp",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/231/K202_1537991682-500x375-7e2.jpg",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/231/K202_1537991682-500x375-6d1.webp",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/231/K201_1537991681-x-d34.webp"
+    ],
+    "floorPlans": [
+      "https://domocentr.pro/assets/cache/images/assets/galleries/231/K201_1537991681-500x375-7e2.jpg",
+      "https://domocentr.pro/assets/cache/images/planirovka/trend7_1537991682-x-d34.webp",
+      "https://domocentr.pro/assets/cache/images/planirovka/trend7_1537991682-500x375-5ca.webp"
+    ],
+    "isPublished": false,
+    "createdAt": "2026-12-12T09:54:29+00:00"
+  },
+  {
+    "id": 116,
+    "slug": "astra",
+    "title": "Астра",
+    "technology": null,
+    "area": null,
+    "floors": 1,
+    "price": null,
+    "shortDescription": "",
+    "description": "",
+    "coverImage": "https://domocentr.pro/assets/cache/images/assets/galleries/219/K81_1537988598-500x375-7e2.jpg",
+    "gallery": [
+      "https://domocentr.pro/assets/cache/images/assets/galleries/219/K82_1537988598-x-d34.webp",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/219/K82_1537988598-500x375-7e2.jpg",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/219/K82_1537988598-500x375-6d1.webp",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/219/K81_1537988598-x-d34.webp"
+    ],
+    "floorPlans": [
+      "https://domocentr.pro/assets/cache/images/assets/galleries/219/K81_1537988598-500x375-7e2.jpg",
+      "https://domocentr.pro/assets/cache/images/planirovka/astra7_1537988598-x-d34.webp",
+      "https://domocentr.pro/assets/cache/images/planirovka/astra7_1537988598-500x375-5ca.webp",
+      "https://domocentr.pro/assets/cache/images/planirovka/astra7__kopiya_1537988599-x-d34.webp",
+      "https://domocentr.pro/assets/cache/images/planirovka/astra7__kopiya_1537988599-500x375-5ca.webp"
+    ],
+    "isPublished": false,
+    "createdAt": "2026-12-12T09:54:31+00:00"
+  },
+  {
+    "id": 117,
+    "slug": "modulnyy",
+    "title": "Модульный",
+    "technology": null,
+    "area": null,
+    "floors": null,
+    "price": null,
+    "shortDescription": "",
+    "description": "",
+    "coverImage": "https://domocentr.pro/assets/cache/images/assets/galleries/388/21_1690465770-500x375-7e2.jpg",
+    "gallery": [
+      "https://domocentr.pro/assets/cache/images/assets/galleries/388/27_1690465771-x-d34.webp",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/388/27_1690465771-500x375-7e2.jpg",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/388/27_1690465771-500x375-6d1.webp",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/388/26_1690465771-x-d34.webp"
+    ],
+    "floorPlans": [
+      "https://domocentr.pro/assets/cache/images/assets/galleries/388/21_1690465770-500x375-7e2.jpg",
+      "https://domocentr.pro/assets/cache/images/planirovka/230118_1UCoryray8_1690465771-x-d34.webp",
+      "https://domocentr.pro/assets/cache/images/planirovka/230118_1UCoryray8_1690465771-500x375-5ca.webp",
+      "https://domocentr.pro/assets/cache/images/planirovka/230118_1UCoryray9_1690465772-x-d34.webp",
+      "https://domocentr.pro/assets/cache/images/planirovka/230118_1UCoryray9_1690465772-500x375-5ca.webp"
+    ],
+    "isPublished": false,
+    "createdAt": "2026-12-12T09:54:33+00:00"
+  },
+  {
+    "id": 118,
+    "slug": "premer",
+    "title": "Премьер",
+    "technology": "sip",
+    "area": null,
+    "floors": 1,
+    "price": null,
+    "shortDescription": "",
+    "description": "",
+    "coverImage": "https://domocentr.pro/assets/cache/images/assets/galleries/234/K242_1537992588-500x375-7e2.jpg",
+    "gallery": [
+      "https://domocentr.pro/assets/cache/images/assets/galleries/234/K241_1537992588-x-d34.webp",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/234/K241_1537992588-500x375-7e2.jpg",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/234/K241_1537992588-500x375-6d1.webp",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/234/K242_1537992588-x-d34.webp"
+    ],
+    "floorPlans": [
+      "https://domocentr.pro/assets/cache/images/assets/galleries/234/K242_1537992588-500x375-7e2.jpg",
+      "https://domocentr.pro/assets/cache/images/planirovka/premier7_1537992588-x-d34.webp",
+      "https://domocentr.pro/assets/cache/images/planirovka/premier7_1537992588-500x375-5ca.webp"
+    ],
+    "isPublished": false,
+    "createdAt": "2026-12-12T09:54:35+00:00"
+  },
+  {
+    "id": 119,
+    "slug": "optima",
+    "title": "Оптима",
+    "technology": null,
+    "area": null,
+    "floors": null,
+    "price": null,
+    "shortDescription": "",
+    "description": "",
+    "coverImage": "https://domocentr.pro/assets/cache/images/assets/galleries/215/K31_1537987351-500x375-7e2.jpg",
+    "gallery": [
+      "https://domocentr.pro/assets/cache/images/assets/galleries/215/K32_1537987352-x-d34.webp",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/215/K32_1537987352-500x375-7e2.jpg",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/215/K32_1537987352-500x375-6d1.webp",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/215/K31_1537987351-x-d34.webp"
+    ],
+    "floorPlans": [
+      "https://domocentr.pro/assets/cache/images/assets/galleries/215/K31_1537987351-500x375-7e2.jpg",
+      "https://domocentr.pro/assets/cache/images/planirovka/optima7_1537987352-x-d34.webp",
+      "https://domocentr.pro/assets/cache/images/planirovka/optima7_1537987352-500x375-5ca.webp",
+      "https://domocentr.pro/assets/cache/images/planirovka/optima8_1537987352-x-d34.webp",
+      "https://domocentr.pro/assets/cache/images/planirovka/optima8_1537987352-500x375-5ca.webp"
+    ],
+    "isPublished": false,
+    "createdAt": "2026-12-12T09:54:37+00:00"
+  },
+  {
+    "id": 120,
+    "slug": "osmo",
+    "title": "Осмо",
+    "technology": null,
+    "area": null,
+    "floors": 1,
+    "price": null,
+    "shortDescription": "",
+    "description": "",
+    "coverImage": "https://domocentr.pro/assets/cache/images/assets/galleries/340/HomaRGB_color_fhdr_1558300461-500x375-7e2.jpg",
+    "gallery": [
+      "https://domocentr.pro/assets/cache/images/assets/galleries/340/1RGB_color_kopiya_fhdr_1558300461-x-d34.webp",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/340/1RGB_color_kopiya_fhdr_1558300461-500x375-7e2.jpg",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/340/1RGB_color_kopiya_fhdr_1558300461-500x375-6d1.webp",
+      "https://domocentr.pro/assets/cache/images/assets/galleries/340/2RGB_color_kopiya_fhdr_1558300461-x-d34.webp"
+    ],
+    "floorPlans": [
+      "https://domocentr.pro/assets/cache/images/assets/galleries/340/HomaRGB_color_fhdr_1558300461-500x375-7e2.jpg",
+      "https://domocentr.pro/assets/cache/images/planirovka/14_02_19_dobrynya_1558300462-x-d34.webp",
+      "https://domocentr.pro/assets/cache/images/planirovka/14_02_19_dobrynya_1558300462-500x375-5ca.webp"
+    ],
+    "isPublished": false,
+    "createdAt": "2026-12-12T09:54:39+00:00"
+  }
+]

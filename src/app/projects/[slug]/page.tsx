@@ -11,7 +11,7 @@ import JsonLd from "@/components/JsonLd";
 import MessengerLinks from "@/components/MessengerLinks";
 import { CONTACTS } from "@/lib/content";
 import { siteUrl, siteLocale } from "@/lib/site";
-import { absoluteImage, formatPrice, getProjectSpecs } from "@/lib/projects";
+import { absoluteImage, formatPriceOrRequest, getProjectSpecs } from "@/lib/projects";
 import {
   getAllProjectSlugs,
   getProjectBySlug,
@@ -30,7 +30,15 @@ type Props = { params: Promise<{ slug: string }> };
 
 export async function generateStaticParams() {
   const slugs = await getAllProjectSlugs();
-  return slugs.map((slug) => ({ slug }));
+
+  if (slugs.length > 0) {
+    return slugs.map((slug) => ({ slug }));
+  }
+
+  // output: 'export' требует хотя бы один сгенерированный маршрут.
+  // Если опубликованных проектов нет, генерируем служебный путь —
+  // страница вызовет notFound(), и сборка не упадёт.
+  return [{ slug: "__unpublished__" }];
 }
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
@@ -74,13 +82,18 @@ export default async function ProjectPage({ params }: Props) {
     image: [project.coverImage, ...project.gallery].map(absoluteImage),
     url: `${siteUrl}/projects/${project.slug}`,
     brand: { "@id": `${siteUrl}/#organization` },
-    offers: {
-      "@type": "Offer",
-      price: project.price,
-      priceCurrency: "RUB",
-      availability: "https://schema.org/InStock",
-      url: `${siteUrl}/projects/${project.slug}`,
-    },
+    // Offer добавляем только при известной цене (в части данных price = null).
+    ...(project.price > 0
+      ? {
+          offers: {
+            "@type": "Offer",
+            price: project.price,
+            priceCurrency: "RUB",
+            availability: "https://schema.org/InStock",
+            url: `${siteUrl}/projects/${project.slug}`,
+          },
+        }
+      : {}),
   };
 
   return (
@@ -123,7 +136,7 @@ export default async function ProjectPage({ params }: Props) {
                 </dl>
 
                 <p className="mt-6 text-3xl font-extrabold text-wood">
-                  {formatPrice(project.price)}
+                  {formatPriceOrRequest(project.price)}
                 </p>
 
                 <div className="mt-6 flex flex-wrap items-center gap-3">

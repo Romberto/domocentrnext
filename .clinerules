@@ -1,0 +1,59 @@
+# Domocentr — project rules (Cline)
+
+## Stack
+- Next.js 16.4.6 (App Router, RSC, Turbopack default), React 19.3, TypeScript 5 strict, Node 20+.
+- Tailwind CSS v4 via `@tailwindcss/turbopack`; theme in `src/app/globals.css` (`@theme`), no tailwind.config.js.
+- No state/UI libraries, no test runner, no linter script. Dependencies are fixed in `package.json`.
+
+## Next.js version notes
+- Next 16: `params` are Promises (`params: Promise<{ slug: string }>`), `middleware` is `proxy`, Turbopack config lives in `next.config.ts`.
+- Before using unfamiliar Next APIs, read the guide in `node_modules/next/dist/docs/` (AGENTS.md rule).
+
+## Router / rendering
+- App Router only. Server Components by default; `"use client"` only for interactivity (LeadForm, MobileMenu, ProjectGallery, FloorPlans).
+- `output: "export"`, `images.unoptimized: true`, `trailingSlash: true`, `reactCompiler: true`.
+- `/projects/[slug]`: `generateStaticParams` + `dynamicParams = false`; `revalidate = 600` is inert until server mode.
+- Catalog pagination is route-based (static export cannot read `searchParams`): `/projects/`, `/projects/page/N/`, `/projects/technology/<sip|gazobeton>/(page/N/)`; page 1 has no number, `page/1/` canonicals to `/projects/`. Page size: `PROJECTS_PAGE_SIZE` (20) in `lib/api/pagination.ts`; invalid/out-of-range page -> 404 (`dynamicParams = false`).
+- List links use `#projects-list` anchor so page changes land on the list start; keep `<html data-scroll-behavior="smooth">` — without it Next 16 no longer disables smooth scroll on route transitions and pages scroll away.
+- Every page renders `<Header />` and `<Footer />` explicitly; root layout only adds fonts, JSON-LD and Yandex Metrika.
+- Remote project images are allowed by `next.config.ts` `remotePatterns` (domocentr.pro etc.).
+
+## Styling
+- Tailwind utilities inline; tokens: `forest`, `cream`, `wood`, `ink`, `muted`; breakpoints sm 480 / md 820 / lg 1024 / xl 1440.
+- Container: `mx-auto w-full max-w-[1200px] px-4 sm:px-6 md:py-[88px] lg:px-8`. Buttons: `h-12 min-h-[44px] rounded-[10px]`; radii 10–12px.
+- Font Manrope via `next/font`, variable `--font-manrope`.
+
+## Structure
+- `src/app` — routes, metadata, `sitemap.ts`, `robots.ts`, `error.tsx` / `loading.tsx` / `not-found.tsx`.
+- `src/components` — presentational blocks, PascalCase `.tsx`, default export.
+- `src/lib/content.ts` — Russian UI copy, contacts, nav; `src/lib/site.ts` — SEO/JSON-LD; `src/lib/projects.ts` — types + formatters.
+- `src/lib/api/projects.ts` — the only data-access layer (`getProjects`, `getProjectsPage`, `getAllProjectSlugs`, `getProjectBySlug`); `src/lib/api/projects.json` is the single source of truth for projects; `mock-projects.ts` maps raw JSON to `Project`; `sort-projects.ts` — canonical catalog order; `pagination.ts` — page size + slicing.
+- `src/lib/projects-catalog.ts` — catalog URL scheme, headings, metadata (canonical/prev/next); `ProjectsPageView` renders the shared catalog layout for all paged routes.
+- `public/images` — static assets. Alias `@/*` -> `src/*`.
+
+## Conventions
+- TS strict, no `any` in new code, type-only imports via `import type`.
+- Keep API calls inside `src/lib/api/projects.ts`; components never fetch directly.
+- Reusable copy/data belongs in `src/lib/content.ts` (or `projects.json`), not hardcoded in JSX.
+- Use `next/link` and `next/image` for internal navigation/images; format values with helpers from `src/lib/projects.ts`.
+
+## Restrictions (do not change without explicit request)
+- `next.config.ts`: `output`, `images.unoptimized`, `trailingSlash`, `remotePatterns`, Tailwind Turbopack rule.
+- Public API of `src/lib/api/projects.ts`: `getProjects`, `getProjectsPage`, `getProjectBySlug`, `getAllProjectSlugs`, `ApiError`, `ProjectsQuery`; catalog routes/URL scheme in `src/lib/projects-catalog.ts`.
+- Project data/slugs in `projects.json` and the "no published projects -> show all" mock fallback.
+- No new dependencies, no linter/test setup, no App Router -> Pages Router migration.
+- No unrelated reformatting; do not bulk-rewrite existing Russian comments.
+- Keep the auto-generated `<!-- BEGIN:nextjs-agent-rules -->` block in `AGENTS.md` (re-created by `next dev`).
+
+## Commands
+- `npm run dev` — Turbopack dev server (http://localhost:3000).
+- `npm run build` — static export into `out/` (gitignored). `npm start` is not usable with `output: "export"`.
+- Validate with `npx tsc --noEmit` and `npm run build`.
+
+## Memory bank protocol
+- At the start of every task read `memory-bank/activeContext.md` and `memory-bank/progress.md`; read `projectbrief.md`, `techContext.md`, `systemPatterns.md` only when the task needs that area.
+- After significant changes update `memory-bank/activeContext.md` and `memory-bank/progress.md`.
+
+## Language
+- Always reply to the user in Russian (explanations, questions, summaries), regardless of the prompt or file language.
+- Code, identifiers, in-code comments and memory-bank files stay in English.

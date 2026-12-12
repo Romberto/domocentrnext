@@ -9,7 +9,7 @@ export default function Header() {
     <header className="sticky top-0 z-50 border-b border-ink/10 bg-white">
       <div className="mx-auto grid h-[76px] w-full max-w-[1200px] grid-cols-[1fr_auto_1fr] items-center gap-4 px-4 sm:px-6 lg:px-8">
         <Link
-          href="#"
+          href="/"
           className="justify-self-start"
           aria-label="Домоцентр — наверх страницы"
         >

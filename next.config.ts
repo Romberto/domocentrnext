@@ -9,6 +9,7 @@ const nextConfig: NextConfig = {
       // Учитываются только когда unoptimized: false (после перехода на сервер).
       { protocol: "https", hostname: "domocentrsar.ru" },
       { protocol: "https", hostname: "api.domocentrsar.ru" },
+      { protocol: "https", hostname: "domocentr.pro" },
     ],
   },
   trailingSlash: true,

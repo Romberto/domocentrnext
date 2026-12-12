@@ -1,122 +1,171 @@
-import type { Project } from "@/lib/projects";
+import type { Project, Technology } from "@/lib/projects";
+import projectsJson from "./projects.json";
 
-// Временные данные для режима USE_MOCK_DATA=true.
-// Изображения — заглушки из public/images; замените на реальные фото проектов.
-export const mockProjects: Project[] = [
-  {
-    id: 1,
-    slug: "dom-120-sip",
-    title: "Дом 120 м² из СИП-панелей",
-    technology: "sip",
-    area: 120,
-    floors: 2,
-    bedrooms: 4,
-    price: 4200000,
-    shortDescription:
-      "Тёплый двухэтажный дом для семьи — быстрая сборка и экономичное отопление.",
-    description:
-      "Проект дома 120 м² из СИП-панелей для круглогодичного проживания. На первом этаже — кухня-гостиная, санузел и техническое помещение, на втором — четыре спальни. Лёгкий фундамент и низкие затраты на отопление.",
-    coverImage: "/images/sip.png",
-    gallery: ["/images/sip.png", "/images/hero.jpg", "/images/roof.jpg"],
-    floorPlans: ["/images/roof.jpg"],
-    isPublished: true,
-    createdAt: "2025-01-15T10:00:00Z",
-  },
-  {
-    id: 2,
-    slug: "dom-95-gazobeton",
-    title: "Дом 95 м² из газобетона",
-    technology: "gazobeton",
-    area: 95,
-    floors: 1,
-    bedrooms: 3,
-    price: 5200000,
-    shortDescription:
-      "Одноэтажный капитальный дом на поколения — привычный и надёжный.",
-    description:
-      "Проект одноэтажного дома 95 м² из газобетона. Простая и удобная планировка с тремя спальнями, просторной кухней-гостиной и котельной. Долговечные негорючие стены и комфортный микроклимат.",
-    coverImage: "/images/gazobeton.jpeg",
-    gallery: ["/images/gazobeton.jpeg", "/images/hero.jpg", "/images/roof.jpg"],
-    floorPlans: ["/images/roof.jpg"],
-    isPublished: true,
-    createdAt: "2025-02-01T10:00:00Z",
-  },
-  {
-    id: 3,
-    slug: "dom-150-sip",
-    title: "Дом 150 м² из СИП-панелей",
-    technology: "sip",
-    area: 150,
-    floors: 2,
-    bedrooms: 5,
-    price: 5250000,
-    shortDescription: "Просторный дом для большой семьи с пятью спальнями.",
-    description:
-      "Проект дома 150 м² из СИП-панелей с пятью спальнями и большой кухней-гостиной. Энергоэффективные стены снижают расходы на отопление, а лёгкий фундамент экономит бюджет.",
-    coverImage: "/images/sip.png",
-    gallery: ["/images/sip.png", "/images/roof.jpg", "/images/hero.jpg"],
-    floorPlans: ["/images/roof.jpg"],
-    isPublished: true,
-    createdAt: "2025-02-20T10:00:00Z",
-  },
-  {
-    id: 4,
-    slug: "dom-180-gazobeton",
-    title: "Дом 180 м² из газобетона",
-    technology: "gazobeton",
-    area: 180,
-    floors: 2,
-    bedrooms: 5,
-    price: 9900000,
-    shortDescription: "Просторный двухэтажный дом с гаражом и террасой.",
-    description:
-      "Проект дома 180 м² из газобетона для большой семьи. Два этажа, пять спален, гараж и терраса. Любая архитектура и планировка по индивидуальному проекту.",
-    coverImage: "/images/gazobeton.jpeg",
-    gallery: [
-      "/images/gazobeton.jpeg",
-      "/images/hero.jpg",
-      "/images/roof.jpg",
-      "/images/sip.png",
-    ],
-    floorPlans: ["/images/roof.jpg"],
-    isPublished: true,
-    createdAt: "2025-03-10T10:00:00Z",
-  },
-  {
-    id: 5,
-    slug: "dom-80-sip",
-    title: "Дом 80 м² из СИП-панелей",
-    technology: "sip",
-    area: 80,
-    floors: 1,
-    bedrooms: 2,
-    price: 2800000,
-    shortDescription:
-      "Компактный и тёплый дом для небольшой семьи или дачи.",
-    description:
-      "Проект компактного дома 80 м² из СИП-панелей. Одноэтажная планировка с двумя спальнями, кухней-гостиной и санузлом. Быстрое строительство и минимальные расходы на отопление.",
-    coverImage: "/images/hero.jpg",
-    gallery: ["/images/hero.jpg", "/images/sip.png", "/images/roof.jpg"],
-    floorPlans: ["/images/roof.jpg"],
-    isPublished: true,
-    createdAt: "2025-03-25T10:00:00Z",
-  },
-  {
-    id: 6,
-    slug: "dom-200-gazobeton",
-    title: "Дом 200 м² из газобетона (черновик)",
-    technology: "gazobeton",
-    area: 200,
-    floors: 2,
-    bedrooms: 6,
-    price: 11000000,
-    shortDescription: "Черновик проекта — не показывается на сайте.",
-    description:
-      "Служебный проект с isPublished: false — нужен, чтобы проверить поведение 404 на странице проекта.",
-    coverImage: "/images/gazobeton.jpeg",
-    gallery: ["/images/gazobeton.jpeg"],
-    floorPlans: [],
-    isPublished: false,
-    createdAt: "2025-04-01T10:00:00Z",
-  },
-];
+// ============================================================================
+//  Источник данных — src/lib/api/projects.json (единственный источник правды).
+//  Чтобы добавить/изменить проект, редактируйте только projects.json.
+//  API-слой, компоненты и страницы менять не нужно.
+// ============================================================================
+
+// Сырая форма записи из projects.json — часть полей может быть null/пустой.
+type RawProject = {
+  id: number;
+  slug: string;
+  title: string;
+  technology: string | null;
+  area: number | null;
+  floors: number | null;
+  price: number | null;
+  shortDescription: string | null;
+  description: string | null;
+  coverImage: string | null;
+  gallery: string[] | null;
+  floorPlans: string[] | null;
+  isPublished: boolean;
+  createdAt: string;
+};
+
+// resolveJsonModule уже включён в tsconfig.json, поэтому JSON импортируется.
+// Приводим через unknown: в JSON есть null, которого нет в union-типах.
+const rawProjects = projectsJson as unknown as RawProject[];
+
+const isTechnology = (value: unknown): value is Technology =>
+  value === "sip" || value === "gazobeton";
+
+const toNumber = (value: unknown): number =>
+  typeof value === "number" && Number.isFinite(value) ? value : 0;
+
+const toText = (value: unknown): string =>
+  typeof value === "string" ? value : "";
+
+const toStringArray = (value: unknown): string[] =>
+  Array.isArray(value)
+    ? value.filter(
+        (item): item is string => typeof item === "string" && item.trim() !== "",
+      )
+    : [];
+
+// Объект из projects.json -> Project.
+function toProject(raw: RawProject): Project {
+  const gallery = toStringArray(raw.gallery);
+  const technologyIsKnown = isTechnology(raw.technology);
+
+  return {
+    id: toNumber(raw.id),
+    slug: toText(raw.slug),
+    title: toText(raw.title),
+    // В JSON technology бывает null. Тип требует "sip" | "gazobeton",
+    // поэтому подставляем "sip" как техническое значение по умолчанию,
+    // а флаг technologyIsKnown не даёт показывать его пользователю.
+    technology: technologyIsKnown ? (raw.technology as Technology) : "sip",
+    technologyIsKnown,
+    // area = null -> 0; проверка ниже предупредит о проблеме.
+    area: toNumber(raw.area),
+    floors: toNumber(raw.floors),
+    // bedrooms в JSON отсутствует — поле опциональное, оставляем undefined.
+    price: toNumber(raw.price),
+    shortDescription: toText(raw.shortDescription),
+    description: toText(raw.description),
+    coverImage: toText(raw.coverImage) || gallery[0] || "",
+    gallery,
+    floorPlans: toStringArray(raw.floorPlans),
+    isPublished: Boolean(raw.isPublished),
+    createdAt: toText(raw.createdAt),
+  };
+}
+
+const mappedProjects: Project[] = rawProjects.map(toProject);
+
+// Лёгкая проверка при загрузке модуля: не бросает исключение, а пишет в
+// консоль понятные предупреждения с id/slug проблемного проекта.
+function validateProjects(projects: Project[], raw: RawProject[]): void {
+  const seenSlugs = new Set<string>();
+  const seenIds = new Set<number>();
+  const lines: string[] = [];
+
+  const duplicateSlugs: string[] = [];
+  const duplicateIds: string[] = [];
+  const emptySlug: Project[] = [];
+  const emptyTitle: Project[] = [];
+  const invalidTech: Project[] = [];
+  const badArea: Project[] = [];
+  const badPrice: Project[] = [];
+  const badFloors: Project[] = [];
+  const emptyShort: Project[] = [];
+  const emptyDesc: Project[] = [];
+
+  const ref = (project: Project) => project.slug || `#${project.id}`;
+  // Список в консоли ограничиваем, чтобы не заваливать вывод сотней слагов.
+  const list = (items: Project[]) => {
+    const names = items.map(ref);
+    const MAX = 15;
+    return names.length > MAX
+      ? `${names.slice(0, MAX).join(", ")} … и ещё ${names.length - MAX}`
+      : names.join(", ");
+  };
+
+  projects.forEach((project, index) => {
+    if (!project.slug.trim()) {
+      emptySlug.push(project);
+    } else if (seenSlugs.has(project.slug)) {
+      duplicateSlugs.push(project.slug);
+    } else {
+      seenSlugs.add(project.slug);
+    }
+
+    if (seenIds.has(project.id)) {
+      duplicateIds.push(String(project.id));
+    } else {
+      seenIds.add(project.id);
+    }
+
+    if (!project.title.trim()) emptyTitle.push(project);
+    if (!isTechnology(raw[index]?.technology)) invalidTech.push(project);
+    if (project.area <= 0) badArea.push(project);
+    if (project.price <= 0) badPrice.push(project);
+    if (project.floors <= 0) badFloors.push(project);
+    if (!project.shortDescription.trim()) emptyShort.push(project);
+    if (!project.description.trim()) emptyDesc.push(project);
+  });
+
+  if (duplicateSlugs.length > 0)
+    lines.push(`дубликаты slug: ${[...new Set(duplicateSlugs)].join(", ")}`);
+  if (duplicateIds.length > 0)
+    lines.push(`дубликаты id: ${[...new Set(duplicateIds)].join(", ")}`);
+  if (emptySlug.length > 0) lines.push(`пустой slug: ${list(emptySlug)}`);
+  if (emptyTitle.length > 0) lines.push(`пустой title: ${list(emptyTitle)}`);
+  if (invalidTech.length > 0)
+    lines.push(
+      `technology не "sip"/"gazobeton" (${invalidTech.length}): ${list(invalidTech)}`,
+    );
+  if (badArea.length > 0)
+    lines.push(`area <= 0 или null (${badArea.length}): ${list(badArea)}`);
+  if (badPrice.length > 0)
+    lines.push(`price <= 0 или null (${badPrice.length}): ${list(badPrice)}`);
+  if (badFloors.length > 0)
+    lines.push(`floors <= 0 или null (${badFloors.length}): ${list(badFloors)}`);
+  if (emptyShort.length > 0)
+    lines.push(
+      `пустой shortDescription (${emptyShort.length}): ${list(emptyShort)}`,
+    );
+  if (emptyDesc.length > 0)
+    lines.push(`пустой description (${emptyDesc.length}): ${list(emptyDesc)}`);
+
+  if (projects.length > 0 && projects.every((p) => !p.isPublished)) {
+    lines.push(
+      `все ${projects.length} проектов с isPublished=false — mock-режим покажет их все (см. fallback в lib/api/projects.ts)`,
+    );
+  }
+
+  if (lines.length > 0) {
+    console.warn(
+      `[mock-projects] Проверка projects.json: записей ${projects.length}, замечаний ${lines.length}.`,
+    );
+    lines.forEach((line) => console.warn(`[mock-projects] - ${line}`));
+  }
+}
+
+validateProjects(mappedProjects, rawProjects);
+
+// Имя и сигнатура экспорта сохранены — API-слой и компоненты менять не нужно.
+export const mockProjects: Project[] = mappedProjects;
